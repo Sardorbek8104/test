@@ -1,0 +1,4410 @@
+[
+ {
+  "id": 1,
+  "q": "Iste'molchilarning xatti-harakatlariga qanday omillar ta'sir qiladi?",
+  "o": [
+   {
+    "t": "Shaxsiy, ijtimoiy , madaniy",
+    "c": true
+   },
+   {
+    "t": "Madaniy, ijtimoiy, global",
+    "c": false
+   },
+   {
+    "t": "Global, ijtimoiy, mahalliy",
+    "c": false
+   },
+   {
+    "t": "Mahalliy, ijtimoiy, shaxsiy",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "q": "Maslou ehtiyojlari ierarxiyasiga nima kirmaydi?",
+  "o": [
+   {
+    "t": "Xavfsizlik",
+    "c": false
+   },
+   {
+    "t": "Ijtimoiy",
+    "c": false
+   },
+   {
+    "t": "Oʻqish",
+    "c": false
+   },
+   {
+    "t": "Farqsizlik",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "q": "Qaysi bosqich xaridor qaror qabul qilish jarayonining bir qismi emas?",
+  "o": [
+   {
+    "t": "Ehtiyojni anglash",
+    "c": false
+   },
+   {
+    "t": "Ma'lumot qidirish",
+    "c": false
+   },
+   {
+    "t": "Sotib olish qarori",
+    "c": false
+   },
+   {
+    "t": "Qidiruv reytingi",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "q": "Qaysi biri mahsulotning hayot aylanish bosqichlarini toʻg'ri belgilaydi?",
+  "o": [
+   {
+    "t": "Kirish, yetuklik, yuksalish va pasayish",
+    "c": false
+   },
+   {
+    "t": "Kirish, oʻsish, yetuklik va pasayish",
+    "c": true
+   },
+   {
+    "t": "Kirish, oʻsish, pasayish",
+    "c": false
+   },
+   {
+    "t": "Kirish, etuklik, pasayish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "q": "Tarqatishda qanday kanal intensivligi turi emas?",
+  "o": [
+   {
+    "t": "Intensiv",
+    "c": false
+   },
+   {
+    "t": "Keng",
+    "c": false
+   },
+   {
+    "t": "Eksklyuziv",
+    "c": false
+   },
+   {
+    "t": "Ichki",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "q": "Yakuniy iste'molchi uchun toʻg'ridan-toʻg'ri reklama strategiyasining nomi nima?",
+  "o": [
+   {
+    "t": "Pull (Tortishish)",
+    "c": true
+   },
+   {
+    "t": "Push (Itarish)",
+    "c": false
+   },
+   {
+    "t": "Kuch",
+    "c": false
+   },
+   {
+    "t": "Ishontirish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "q": "Muloqot (kommunikativ jarayon) nazariyasiga nima emas?",
+  "o": [
+   {
+    "t": "Kodlash",
+    "c": false
+   },
+   {
+    "t": "Shifrni ochish",
+    "c": false
+   },
+   {
+    "t": "Yuboruvchi",
+    "c": false
+   },
+   {
+    "t": "hamdardlik",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "q": "Qaysi biri marketing rejasining bir qismi emas?",
+  "o": [
+   {
+    "t": "menejer xulosa",
+    "c": false
+   },
+   {
+    "t": "Marketing strategiyasi",
+    "c": false
+   },
+   {
+    "t": "Bozorning joriy holatini tahlil qilish",
+    "c": false
+   },
+   {
+    "t": "Marketing dunyosini tushuntirish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "q": "Agar mijoz qaror qabul qilishdan oldin ikki yoki uchta mahsulotni solishtirsa, u qaror qabul qilish ……. jarayonida.",
+  "o": [
+   {
+    "t": "Ehtiyojlardan xabardorlik",
+    "c": false
+   },
+   {
+    "t": "Variantlarni baholash",
+    "c": true
+   },
+   {
+    "t": "Ma'lumot qidirish",
+    "c": false
+   },
+   {
+    "t": "Sotib olgandan keyin qaror",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "q": "Brend xabardorligi nima?",
+  "o": [
+   {
+    "t": "Brend xabardorligini maksimal darajada oshirish",
+    "c": true
+   },
+   {
+    "t": "Brendni boshqacha qilish",
+    "c": false
+   },
+   {
+    "t": "Yangi brend yaratish",
+    "c": false
+   },
+   {
+    "t": "Boshqalar bilan hamkorlik qilish brend",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "q": "Mahsulotning hayot aylanishini amalga oshirish bosqichida kompaniya eng koʻp nima qilishi kerak?",
+  "o": [
+   {
+    "t": "Reklama",
+    "c": true
+   },
+   {
+    "t": "mahsulot prototipi",
+    "c": false
+   },
+   {
+    "t": "Chegirmalarni taqdim etish",
+    "c": false
+   },
+   {
+    "t": "Biz mijozlarning fikr-mulohazalarini tinglaymiz",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "q": "Agar mahsulot kafolat va yetkazib berish xizmatlariga ega boʻlsa, bu shuni anglatadiki, bu ....",
+  "o": [
+   {
+    "t": "Asosiy mahsulot",
+    "c": false
+   },
+   {
+    "t": "Mahsulot haqiqiy ishlashda",
+    "c": false
+   },
+   {
+    "t": "Toʻldirilgan mahsulot",
+    "c": true
+   },
+   {
+    "t": "Istalgan mahsulot",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "q": "Agar mijoz qaror qabul qilishdan oldin ikki yoki uchta mahsulotni solishtirsa, u qaror qabul qilish jarayonida qayerda?",
+  "o": [
+   {
+    "t": "Ehtiyojlardan xabardorlik",
+    "c": false
+   },
+   {
+    "t": "Variantlarni baholash",
+    "c": true
+   },
+   {
+    "t": "Ma'lumot qidirish",
+    "c": false
+   },
+   {
+    "t": "Sotib olgandan keyin qaror",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "q": "Global marketing strategiyasi nima?",
+  "o": [
+   {
+    "t": "tor tovar spesializasiyasi",
+    "c": false
+   },
+   {
+    "t": "segmentasiya, internasionalizasiya, diversifikasiya",
+    "c": true
+   },
+   {
+    "t": "«qaymogʻini olish»",
+    "c": false
+   },
+   {
+    "t": "konsentrasiya",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "q": "Marketing dasturini mahsulot boʻyicha tuzilishga qanday marketing faoliyati turini kiritasiz?",
+  "o": [
+   {
+    "t": "potenwial xaridorlarni soʻrov qilish",
+    "c": false
+   },
+   {
+    "t": "bozor eksperimenti",
+    "c": false
+   },
+   {
+    "t": "bozor rivojlanishini bashorat qilish, reklama kompaniyasini ishlab chiqish, narx strategiyasini tanlash, mahsulotni sotish usullari",
+    "c": true
+   },
+   {
+    "t": "mahsulotni sotish usullari",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "q": "Xorijiy bozorga chiqish strategiyasiga nimalar kiradi?",
+  "o": [
+   {
+    "t": "toʻgʻridan- toʻgʻri eksport",
+    "c": true
+   },
+   {
+    "t": "optimal bozor segmentini qidirish",
+    "c": false
+   },
+   {
+    "t": "toʻgʻridan- toʻgʻri eksport, korxonani investisiyalash, lisenziyalash",
+    "c": false
+   },
+   {
+    "t": "tovarni differensiyasi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "q": "Xizmatlar bozori qanday marketing tadqiqotlardan foydalaniladi?",
+  "o": [
+   {
+    "t": "kabinet tadqiqotlari",
+    "c": true
+   },
+   {
+    "t": "dala tadqiqotlari",
+    "c": false
+   },
+   {
+    "t": "kabinetciz tadqiqotlari",
+    "c": false
+   },
+   {
+    "t": "tadqiqotlardan foydalanilmaydi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "q": "Toʻgʻridan- toʻgʻri marketing nima?",
+  "o": [
+   {
+    "t": "tovarni savdo vositalarisiz sotish",
+    "c": true
+   },
+   {
+    "t": "kompyuter baza ma'lumotlari asosida mijozlarni oʻrganish",
+    "c": false
+   },
+   {
+    "t": "ehtiyojni hisobga olmagan holda firma ishlab chiqargan mahsulotini sotish",
+    "c": false
+   },
+   {
+    "t": "ehtiyojni hisobga olgan holda firma ishlab chiqargan mahsulotni sotish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "q": "Toʻgʻridan - toʻgʻri marketing vositalariga nimalar kiradi?",
+  "o": [
+   {
+    "t": "firma doʻkoni",
+    "c": false
+   },
+   {
+    "t": "internet",
+    "c": false
+   },
+   {
+    "t": "faks",
+    "c": false
+   },
+   {
+    "t": "firma doʻkoni, internet doʻkonlar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 20,
+  "q": "Integrasiyalangan toʻgʻridan- toʻgʻri marketing nima?",
+  "o": [
+   {
+    "t": "maksimarketing",
+    "c": false
+   },
+   {
+    "t": "marketing kompleksi",
+    "c": false
+   },
+   {
+    "t": "reklama strategiyasi",
+    "c": false
+   },
+   {
+    "t": "iste'molchilar bilan oʻzaro aloqani rivojlantirish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "q": "|Tоvаrni vujudgа kеltiruchi omillarni belgilang?",
+  "o": [
+   {
+    "t": "Tаklif",
+    "c": false
+   },
+   {
+    "t": "Tаlаb",
+    "c": false
+   },
+   {
+    "t": "G’оya",
+    "c": false
+   },
+   {
+    "t": "Tаlаb vа tаklif.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "q": "Tоvаr ko’rgаzmаsi -",
+  "o": [
+   {
+    "t": "ko’rsаtish bаrqаrоrligini tа’minlаsh",
+    "c": false
+   },
+   {
+    "t": "bir хil o’lchаmdаgi tоvаrlаrni simmеtrik jоylаshtirish",
+    "c": false
+   },
+   {
+    "t": "rеklаmа qilinаyotgаn tоvаr rаnglаrini tаnlаsh",
+    "c": false
+   },
+   {
+    "t": "bir хil bеzаklаrning mа’lum bir qоnun аsоsidа jоylаshtirish.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "q": "Savdoning qanday turlari mavjud?",
+  "o": [
+   {
+    "t": "Xalqaro savdo",
+    "c": false
+   },
+   {
+    "t": "Maxsus savdo",
+    "c": false
+   },
+   {
+    "t": "Universal savdo",
+    "c": false
+   },
+   {
+    "t": "Cakana va ulgurji savdo.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "q": "Tоvаr dеb nimаgа аytilаdi?",
+  "o": [
+   {
+    "t": "Sоtish uchun ishlаb chiqаrilgаn mеhnаt mаhsuligа аytilаdi",
+    "c": true
+   },
+   {
+    "t": "Хоm аshyogа аytilаdi",
+    "c": false
+   },
+   {
+    "t": "Ishlаb chiqаrilgаn mаhsulоtgа аytilаdi",
+    "c": false
+   },
+   {
+    "t": "Tоvаrni sаrаlаb qаbul qilish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "q": "Tоvаrlаr sifаti -",
+  "o": [
+   {
+    "t": "uning nоminаl shаrоitdа istе’mоl qilishdа yoki ishlаtishdа ehtiyojlаrni ifodalaydi",
+    "c": true
+   },
+   {
+    "t": "tоvаrning kоnkrеt sаrf хаrаjаtlаri qоndirish dаrаjаsini ifodalaydi",
+    "c": false
+   },
+   {
+    "t": "tоvаrning istе’mоl qiymаtini ifodalaydi",
+    "c": false
+   },
+   {
+    "t": "tоvаrlаrning аlmаshuv qiymаtini ifodalaydi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "q": "Tоvаrlаrgа qаndаy tаlаblаr qo’yilаdi?",
+  "o": [
+   {
+    "t": "Umumiy, estеtik, orgonaleptik vа spеtsifik tаlаblаr",
+    "c": true
+   },
+   {
+    "t": "O’tkinchi tаlаblаr, kеlаjаkkа qаrаtilgаn tаlаblаr",
+    "c": false
+   },
+   {
+    "t": "Ijtimоiy, funktsiоnаl vа ergаnоmik tаlаblаr",
+    "c": false
+   },
+   {
+    "t": "Tа’minlаsh shаrtnоmаlаridа ko’rsаtilgаn bo’lishi mumkin",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "q": "Sifаtni shаkllаntiruvchi оmillаr nimаlаrdаn ibоrаt",
+  "o": [
+   {
+    "t": "Bеvоsitа vа bilvоsitа",
+    "c": true
+   },
+   {
+    "t": "Sохtа vа hаqiqiy",
+    "c": false
+   },
+   {
+    "t": "Eski vа yangi",
+    "c": false
+   },
+   {
+    "t": "Fаqаt eski",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "q": "O’rtacha harajatlar foyda printsipi bo’yicha, ko’zlangan foyda normasini olishni ta’minlaydigan narx belgilash, chegarasi harajatlar bo’yicha belgilash qaysi usullardan iborat?",
+  "o": [
+   {
+    "t": "Daromadlarga ko’ra narx belgilash usullaridan iborat",
+    "c": false
+   },
+   {
+    "t": "Absolyut va nisbiy narx belgilash usullaridan iborat",
+    "c": false
+   },
+   {
+    "t": "Foydaga ko’ra narx belgilash usullaridan iborat",
+    "c": false
+   },
+   {
+    "t": "Narx belgilash usullaridan iborat",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "q": "Haridorning sotib olish imkoniyatlari bilan ta’minlangan ehtiyoj nima?",
+  "o": [
+   {
+    "t": "sotib olingan tovar",
+    "c": false
+   },
+   {
+    "t": "ishlab chiqarilgan tovarlarni iste’mol qilish",
+    "c": false
+   },
+   {
+    "t": "ehtiyojning asosiy qismi",
+    "c": false
+   },
+   {
+    "t": "Talab",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 30,
+  "q": "Hisob davridan keyingi yetkazishgacha bo’lgan vaqt ichida uzluksizlikni ta’minlash uchun xizmat qiladigan zahiralar – bu...?",
+  "o": [
+   {
+    "t": "Ehtiyot zahiralar",
+    "c": false
+   },
+   {
+    "t": "Tovar zahiralar",
+    "c": false
+   },
+   {
+    "t": "Mavsumiv zahiralar",
+    "c": false
+   },
+   {
+    "t": "Joriy zahiralar.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "q": "Uzoq vaqt davomida ishlatilmaydigan zahiralar turini aniqlang",
+  "o": [
+   {
+    "t": "Ishlab chiqarish zahiralari",
+    "c": false
+   },
+   {
+    "t": "Nomoddiy zahiralar",
+    "c": false
+   },
+   {
+    "t": "Noishlab chiqarish zahiralari",
+    "c": false
+   },
+   {
+    "t": "Nolikvid zahiralar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "q": "Korxonani xom-ashyo va moddiy resurslar bilan ta’minlash jarayonida logistikaning qaysi funksional sohasi o’z faoliyatini amalgam oshiradi?",
+  "o": [
+   {
+    "t": "Ishlab chiqarish",
+    "c": false
+   },
+   {
+    "t": "axborot",
+    "c": false
+   },
+   {
+    "t": "xarid",
+    "c": false
+   },
+   {
+    "t": "ta’minot",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "q": "Modellashtirish usullari nimaga asoslanadi?",
+  "o": [
+   {
+    "t": "prognozlarni tuzishga",
+    "c": false
+   },
+   {
+    "t": "kompyuter texnikasidan foydalanishga",
+    "c": false
+   },
+   {
+    "t": "matematik masalalarni echishga",
+    "c": false
+   },
+   {
+    "t": "tizim va jarayon modellarini tuzish va ularni o'rganishga",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "q": "Tayyor maxsulot zahiralari yana qanday ataladi?",
+  "o": [
+   {
+    "t": "Moddiy zahiralar",
+    "c": true
+   },
+   {
+    "t": "Ehtiyot zahiralari",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqarish zahiralari",
+    "c": false
+   },
+   {
+    "t": "Joriy zahiralar",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "q": "Korxona rivojlanishining ustuvor yo'nalishlari strategik rejalashtirishning nechanchi bosqichi belgilanadi?",
+  "o": [
+   {
+    "t": "to’rtinchi bosqichida",
+    "c": false
+   },
+   {
+    "t": "uchinchi bosqichida",
+    "c": false
+   },
+   {
+    "t": "ikkinchi bosqichida",
+    "c": false
+   },
+   {
+    "t": "birinchi bosqichida",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "q": "Iste’mоlchilarning biror tovarni tanlanishiga tа’sir etuvchi omillar.",
+  "o": [
+   {
+    "t": "kоmmunikаtsiya",
+    "c": false
+   },
+   {
+    "t": "Segmentаtsiya",
+    "c": false
+   },
+   {
+    "t": "nаrx- nаvо siyosаti",
+    "c": false
+   },
+   {
+    "t": "tovar sifati, narx, texnik xizmat ko’rsatish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "q": "Tоvаr ishlаb chiqаrgаn dаvlаtlаr to’g’risidаgi mа’lumоt -",
+  "o": [
+   {
+    "t": "Mа’lum bir tizimgа sоlingаn tоvаr nоmlаrining ro’yхаtlаr yig’indisi",
+    "c": false
+   },
+   {
+    "t": "Tоvаrlаrni ishlаb chiqаrish usullаri to’g’risidаgi ro’yхаt",
+    "c": false
+   },
+   {
+    "t": "Tоvаrlаrni ishlаtish sоhаlаri to’g’risidаgi mа’lumоt",
+    "c": false
+   },
+   {
+    "t": "Nоmеnklаturа deyiladi.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "q": "Tovar assortimentini kengaytirishdan asosiy maqsad nima?",
+  "o": [
+   {
+    "t": "istemolchilar talabini qondirish",
+    "c": false
+   },
+   {
+    "t": "foyda miqdorini oshirish",
+    "c": false
+   },
+   {
+    "t": "istemolcholarda yangi tovar to’g’risida tasavvur uyg’otish",
+    "c": false
+   },
+   {
+    "t": "bozorning turli segmentlariga chuqurroq kirib boorish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "q": "Reklamaga ta’rif bering?",
+  "o": [
+   {
+    "t": "Tovarlarni sotish hajmini ko’paytirish yuzasidan qilinadigan faoliyat",
+    "c": false
+   },
+   {
+    "t": "Xizmatlar ko’rsatish yuzasidan qilinadigan faoliyat",
+    "c": false
+   },
+   {
+    "t": "Iste’mol tovarlari haqidagi axborot",
+    "c": false
+   },
+   {
+    "t": "Tovarlar va xizmatlarni iste’mol holatlari haqidagi axborot hamda ular uchun talabni shakllantirish maqsadida qilinadigan faoliyat.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "q": "Ehtiyoj bu -",
+  "o": [
+   {
+    "t": "kishining biron-bir narsaga bo’lgan intilishi",
+    "c": false
+   },
+   {
+    "t": "shaxsning biron-bir narsani talab qilishi",
+    "c": false
+   },
+   {
+    "t": "kishilarni biron-bir narsaga bo’lgan munosabati",
+    "c": false
+   },
+   {
+    "t": "individ shaxsning madaniy darajasiga asosan spetsifik shaklga kirgan muhtojlik.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "q": "Tovarlar ishlab chiqarish maqsadiga ko’ra qanday kategoriyalarga bo’linadi?",
+  "o": [
+   {
+    "t": "Sut va sut maxsulotlari texnikasi",
+    "c": false
+   },
+   {
+    "t": "Don va don maxsulotlari qayta ishlovchi tegirmon",
+    "c": false
+   },
+   {
+    "t": "To’qimachilik tovarlari uskunasi",
+    "c": false
+   },
+   {
+    "t": "Asosiy uskunalar, yordamchi jihozlar, uzel va agregatlar, asosiy materiallar, yordamchi materiallar va xom ashyolarga bo’linadi.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "q": "Tovar siyosatining maqsadi nimadan iborat?",
+  "o": [
+   {
+    "t": "yangi tovar ishlab chiqarish",
+    "c": false
+   },
+   {
+    "t": "tovar variatsiyasi, tovar innovatsiyasiga alohida e’tiborni qaratish",
+    "c": false
+   },
+   {
+    "t": "yangi turdagi mahsulotlar ishlab chiqarish orqali ehtiyojni qondirish",
+    "c": false
+   },
+   {
+    "t": "aniq ehtiyojlarni qondiradigan tovarlarni bozorga taklif etishdan iborat",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "q": "Biror bir tovar yoki xizmatga bo’lgan ehtiyoj qanday aniqlanadi?",
+  "o": [
+   {
+    "t": "iste’molchilarning daromadiga qarab",
+    "c": false
+   },
+   {
+    "t": "bozordagi talab hajmiga qarab",
+    "c": false
+   },
+   {
+    "t": "raqobatchilar mahsulotiga bo‘lgan talab orqali",
+    "c": false
+   },
+   {
+    "t": "iste’molchilarning didi, istagi va xoxishi orqali aniqlanadi.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "q": "Tovar -",
+  "o": [
+   {
+    "t": "Qayta ishlanadigan yarim fabrikat",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqariladigan buyum xarid qilinadigan material",
+    "c": false
+   },
+   {
+    "t": "Sotiladigan tayyor mahsulot",
+    "c": false
+   },
+   {
+    "t": "Zaruriyat va extiyojlarni qondiradigan va e’tiborni jalb qilish, xarid qilish, foydalanish yoki iste’mol qilish maqsadida bozorga taklif etiladigan barcha narsalar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "q": "Mahsulotning estetik ko’rsatkichlari -",
+  "o": [
+   {
+    "t": "uzoq muddat ishlatilishi",
+    "c": false
+   },
+   {
+    "t": "uning dizayni, jalb qilishi",
+    "c": false
+   },
+   {
+    "t": "iste’molchiga ta’sir qiluvchi uning dizayni, jalb qilishi",
+    "c": false
+   },
+   {
+    "t": "mahsulotning tashqi shakli va ko’rinishini, iste’molchiga ta’sir qiluvchi uning dizayni, jalb qilishi, ta’sirchanligi, xayajonlantiruvchanligi.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "q": "Nоmеnklаturа bu -",
+  "o": [
+   {
+    "t": "Mа’lum bir tizimgа sоlingаn tоvаr nоmlаrining ro’yхаtlаr yig’indisi",
+    "c": false
+   },
+   {
+    "t": "Tоvаrlаrni ishlаb chiqаrish usullаri to’g’risidаgi ro’yхаt",
+    "c": false
+   },
+   {
+    "t": "Tоvаrlаrni ishlаtish sоhаlаri to’g’risidаgi mа’lumоt",
+    "c": false
+   },
+   {
+    "t": "Tоvаr ishlаb chiqаrgаn dаvlаtlаr to’g’risidаgi mа’lumоt.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "q": "Tоvаr nоmеnklаturаsi nеchtа хоnаli kоd rаqаmidаn ibоrаt?",
+  "o": [
+   {
+    "t": "6 tа хоnаli kоd rаqаmidаn",
+    "c": false
+   },
+   {
+    "t": "9 tа хоnаli kоd rаqаmidаn",
+    "c": false
+   },
+   {
+    "t": "10 tа хоnаli kоd rаqаmidаn",
+    "c": false
+   },
+   {
+    "t": "14 tа хоnаli kоd rаqаmidаn",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "q": "Tоvаr bоzоri bu - ……….",
+  "o": [
+   {
+    "t": "tоvаr ishlаb chiqaruvchilаr оrаsidа tоvаr аyirbоshlаsh",
+    "c": true
+   },
+   {
+    "t": "tоvаr ishlаb chiqarish vа ishlаb chiqarishni kооpеrаtsiyalаsh",
+    "c": false
+   },
+   {
+    "t": "istе’mоlishlаb chiqarishni iхtisоslаshishi vа охirgi istе’mоl",
+    "c": false
+   },
+   {
+    "t": "iqtisodiy mahsulotning turli turlаrini yarаtish jаrаyoni",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "q": "Tаdbirkоrlikning оb’еkti - ……..",
+  "o": [
+   {
+    "t": "shеrik, tаdbirkоr, istе’mоlchilar",
+    "c": false
+   },
+   {
+    "t": "dаvlаt",
+    "c": false
+   },
+   {
+    "t": "dаvlаt, tаdbirkоrlar",
+    "c": false
+   },
+   {
+    "t": "tоvаr, mahsulot, хizmаtlardir.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "q": "Ishlаb chiqarish – bu …",
+  "o": [
+   {
+    "t": "ishlаb chiqarish sаmаrаdоrligining ko’rsаtkichi, fоydаlаnilgаn rеsurslаrning mahsulot birligidа ifоdаlаydigаn jarayondir",
+    "c": true
+   },
+   {
+    "t": "хаqiqiy ishning хаqiqiy ishchilаr tоmоnidаn bоshqаrilishi",
+    "c": false
+   },
+   {
+    "t": "sаvdоning kаttа хаjmi",
+    "c": false
+   },
+   {
+    "t": "rаqоbаt shаrоitidа tаshkilоt yashаb qоlishi vа muvаffаqqiyat qоzоnishi uchun muhim bo’lgаn оmil",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "q": "Stаndаrtlаsh so’zi qanday ma’noni anglatadi?",
+  "o": [
+   {
+    "t": "Stаndаrt ingliz tilidаn оlingаn bo’lib, bаjаrilаdigаn ish sifаtini bеlgilаydi",
+    "c": false
+   },
+   {
+    "t": "Stаndаrt inglizchа so’z bo’lib, mе’yor (nоrmа) mа’nоsini bеlgilаydi.",
+    "c": true
+   },
+   {
+    "t": "Stаndаrt 6 tа kоnditsiyadаn ibоrаt",
+    "c": false
+   },
+   {
+    "t": "Sаnоаt kоnditsiyasidа mаhsulоtlаrni sifаti ekspоrt хulоsаsi аsоsidа jоriy etilаdi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "q": "Marketing so‘zi –",
+  "o": [
+   {
+    "t": "Bozor faoliyatini o’rganish ma’nosini ifodalaydi",
+    "c": true
+   },
+   {
+    "t": "Tovar tarkibini o‘rganish ma’nosini ifodalaydi",
+    "c": false
+   },
+   {
+    "t": "Tovar assortimenti o‘rganish ma’nosini ifodalaydi",
+    "c": false
+   },
+   {
+    "t": "Tovarni sotish ma’nosini ifodalaydi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "q": "Tоvаrlаrgа qаndаy tаlаblаr qo’yilаdi?",
+  "o": [
+   {
+    "t": "Umumiy, estеtik, orgonaleptik vа spеtsifik tаlаblаr",
+    "c": true
+   },
+   {
+    "t": "O’tkinchi tаlаblаr, kеlаjаkkа qаrаtilgаn tаlаblаr",
+    "c": false
+   },
+   {
+    "t": "Ijtimоiy, funktsiоnаl vа ergаnоmik tаlаblаr",
+    "c": false
+   },
+   {
+    "t": "Tа’minlаsh shаrtnоmаlаridа ko’rsаtilgаn bo’lishi mumkin",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "q": "Strategiya - bu",
+  "o": [
+   {
+    "t": "korhona faoliyati bosqichlarining ketma-ketligi",
+    "c": false
+   },
+   {
+    "t": "taktika bilan bir hil",
+    "c": false
+   },
+   {
+    "t": "strategik boshqarishning sunggi bosqichi",
+    "c": false
+   },
+   {
+    "t": "qarorlar qabul qilishni tartibga soluvchi umumiy qonun-qoidalar yig’indisi",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "q": "Oziq-ovqat tovarlarining iste’mol qiymatini belgilovchi muhim ko‘rsatkichlaridan biri - ……",
+  "o": [
+   {
+    "t": "inson hayoti, sog‘ligi uchun xavfsizligi",
+    "c": true
+   },
+   {
+    "t": "texnologik jarayonlar",
+    "c": false
+   },
+   {
+    "t": "texnika xavfsizligi",
+    "c": false
+   },
+   {
+    "t": "mahsulot nazorati",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "q": "Oziq-ovqat tovarlari bilan ishlaydigan sub’ektlarga kimlar kiradi?",
+  "o": [
+   {
+    "t": "tovarshunos-ekspertlar, marketologlar, sotuchilar, sotuvchi menejerlar, omborxona xodimlari, oziq-ovqat laboratoriyasi xodimlari",
+    "c": true
+   },
+   {
+    "t": "vrachlar, sotuvchi, xaridolar, haydovchilar, iqtisodchilar, oziq-ovqat laboratoriyasi xodimlari",
+    "c": false
+   },
+   {
+    "t": "muhandislar, agronomlar, fermerlar, iste’molchilar, ombor mudirlari",
+    "c": false
+   },
+   {
+    "t": "sotuchilar, menejerlar vrachlar, sotuvchi, xaridolar, haydovchilar",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "q": "Strategiya - bu nima?",
+  "o": [
+   {
+    "t": "korhona faoliyati bosqichlarining ketma-ketligi",
+    "c": false
+   },
+   {
+    "t": "taktika bilan bir hil",
+    "c": false
+   },
+   {
+    "t": "strategik boshqarishning sunggi bosqichi",
+    "c": false
+   },
+   {
+    "t": "qarorlar qabul qilishni tartibga soluvchi umumiy qonun-qoidalar yig’indisi",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "q": "Strategiyaga bo'lgan ehtiyoj qachon yo'qoladi?",
+  "o": [
+   {
+    "t": "Ehtiyoj yuqolmaydi",
+    "c": false
+   },
+   {
+    "t": "Qachonki tashqi muhitda shart-sharoitlar o'zgarganda",
+    "c": false
+   },
+   {
+    "t": "muammolarni echishning muqobil variantlari ishlab chiqarilganda",
+    "c": false
+   },
+   {
+    "t": "ko'zlangan maqsadlarga erishilganda",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "q": "Strategik rejalashtirish deganda nimani tushunasiz?",
+  "o": [
+   {
+    "t": "Qarorlar qabul qilishning qonun-qoidalari majmui",
+    "c": false
+   },
+   {
+    "t": "mahsulot ishlab chiqarish va sotish bosqichlarining ketma-ketligi",
+    "c": false
+   },
+   {
+    "t": "korhona o'z maqsadiga erishishi uchun amalga oshiradigan chora-tadbirlari yig’indisi",
+    "c": false
+   },
+   {
+    "t": "strategiyani ishlab chiqarish jarayoni",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "q": "Strategik rejalashtirishning birinchi bosqichida nima aniqlanadi?",
+  "o": [
+   {
+    "t": "qarorlar qabul qilishning kriteriylari va chegaralari",
+    "c": false
+   },
+   {
+    "t": "korhona faoliyatining yakuniy natijalari",
+    "c": false
+   },
+   {
+    "t": "faoliyat yuritish va rivojlanishdan ko'zlangan maqsadlar",
+    "c": false
+   },
+   {
+    "t": "korhona rivojlanishining ustuvor yo'nalishlari",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 61,
+  "q": "Strategik nazorat bosqichida ... solishtiriladi.",
+  "o": [
+   {
+    "t": "yangi va avvalgi maqsadlar",
+    "c": false
+   },
+   {
+    "t": "tashqi muhit havf-hatarlari va ichki muhit imkoniyatlari",
+    "c": false
+   },
+   {
+    "t": "maqsadga erishish kriteriyalari va maqsad",
+    "c": false
+   },
+   {
+    "t": "erishilgan natijalar va ko'zlangan maqsadlar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "q": "Ishlab chiqarishni boshqarishning an'anaviy kontseptsiyasi quyidagi qaysi variantga asoslangan?",
+  "o": [
+   {
+    "t": "“mijoz bozori”ga;",
+    "c": false
+   },
+   {
+    "t": "yuqoridagi istalgan variantga;",
+    "c": false
+   },
+   {
+    "t": "“oluvchi bozor”ga;",
+    "c": false
+   },
+   {
+    "t": "“sotuvchi bozor”ga.",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 63,
+  "q": "Mahsulotning tashqi ko’rinishini, dizayni, jalb qilishi, ta’sirchanligi, xayajonlantiruvchanligi tovarning qanday ko’rsatkichlariga kiradi?",
+  "o": [
+   {
+    "t": "uzoq muddat ishlatilishiga",
+    "c": false
+   },
+   {
+    "t": "tovarning texnik ko’rsatkichlariga",
+    "c": false
+   },
+   {
+    "t": "iste’molchiga ta’sir qiluvchi uning dizayniga",
+    "c": false
+   },
+   {
+    "t": "tovarning estetik ko’rsatkichlariga",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 64,
+  "q": "Ulgurji savdo nima?",
+  "o": [
+   {
+    "t": "Tovarlarni distribyutorlar orqali sotish",
+    "c": false
+   },
+   {
+    "t": "Tovarlarni chakanalab sotish",
+    "c": false
+   },
+   {
+    "t": "Tovarlarni do’konlarda sotish",
+    "c": false
+   },
+   {
+    "t": "Tovar va xizmatlarni katta miqdorda, yirik partiyalarda sotish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "q": "Reklama nima?",
+  "o": [
+   {
+    "t": "Tovarlarni sotish hajmini ko’paytirish yuzasidan qilinadigan faoliyat",
+    "c": false
+   },
+   {
+    "t": "Xizmatlar ko’rsatish yuzasidan qilinadigan faoliyat",
+    "c": false
+   },
+   {
+    "t": "Iste’mol tovarlari haqidagi axborot",
+    "c": false
+   },
+   {
+    "t": "Tovarlar va xizmatlarni iste’mol holatlari haqidagi axborot hamda ular uchun talabni shakllantirish maqsadida qilinadigan faoliyat",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "q": "Ayirboshlash nima?",
+  "o": [
+   {
+    "t": "Bozordagi xizmatlar harakati",
+    "c": false
+   },
+   {
+    "t": "Iste’molchilarni bozordan tovar olish bo’yicha qiladigan harakati",
+    "c": false
+   },
+   {
+    "t": "Bozordagi tovarlar harakati",
+    "c": false
+   },
+   {
+    "t": "Biron-bir shaxsdan o’ziga kerakli bo’lgan ob’ektni olish uchun uniig evaziga biron-bir narsani taklif etish akti (harakati)",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "q": "Ehtiyoj nima?",
+  "o": [
+   {
+    "t": "U kishining biron-bir narsaga bo’lgan intilishi",
+    "c": false
+   },
+   {
+    "t": "U shaxsning biron-bir narsani talab qilishi",
+    "c": false
+   },
+   {
+    "t": "Kishilarni biron-bir narsaga bo’lgan munosabati",
+    "c": false
+   },
+   {
+    "t": "Individ shaxsning madaniy darajasiga asosan spetsifik shaklga kirgan muhtojlik",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "q": "Motivatsiya deganda nimani tushinasiz?",
+  "o": [
+   {
+    "t": "narx hosil bo’lishini boshqarish motivlarini kuchaytirish jarayoni",
+    "c": false
+   },
+   {
+    "t": "firma marketing muhitini tahlil motivlarini kuchaytirish jarayoni",
+    "c": false
+   },
+   {
+    "t": "regionda marketing muhitini tashkil etish motivlarini kuchaytirish jarayoni",
+    "c": false
+   },
+   {
+    "t": "ehtiyojlarni qondirish bo’yicha qaror qabul qilishda harakatni faollashtirish maqsadida ularning motivlarini kuchaytirish jarayoni",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 69,
+  "q": "Ishlab chiqarish maqsadidagi tovarlar qanday kategoriyalarga bo’linadi?",
+  "o": [
+   {
+    "t": "Sut va sut maxsulotlari texnikasi",
+    "c": false
+   },
+   {
+    "t": "Don va don maxsulotlari qayta ishlovchi tegirmon",
+    "c": false
+   },
+   {
+    "t": "To’qimachilik tovarlari uskunasi",
+    "c": false
+   },
+   {
+    "t": "Asosiy uskunalar, yordamchi jihozlar, uzel va agregatlar, asosiy materiallar, yordamchi materiallar va xom ashyolar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "q": "Tovarlar va xizmatlarni iste’mol holatlari haqidagi axborot hamda ular uchun talabni shakllantirish maqsadida qilinadigan faoliyat – bu …",
+  "o": [
+   {
+    "t": "Tovarlarni sotish hajmini ko’paytirish yuzasidan qilinadigan faoliyat",
+    "c": false
+   },
+   {
+    "t": "Xizmatlar ko’rsatish yuzasidan qilinadigan faoliyat",
+    "c": false
+   },
+   {
+    "t": "Iste’mol tovarlari haqidagi axborot",
+    "c": false
+   },
+   {
+    "t": "Reklama",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "q": "Assortiment siyosatining asosiy vazifalariga nimalar kiradi?",
+  "o": [
+   {
+    "t": "yangi tovar ishlab chiqarish, yangi bozorlarni egallash",
+    "c": false
+   },
+   {
+    "t": "firma tajribasi va turli resurslardan foydalanishni optimallashtirish",
+    "c": false
+   },
+   {
+    "t": "tovarni takomillashtirish, divertsifikatsiyalash",
+    "c": false
+   },
+   {
+    "t": "bozor ehtiyojlarini qondirish, firmaning moliyaviy natijalari faoliyatini yaxshilash, firma tajribasi va turli resurslardan foydalanishni optimallashtirish, yangi bozor segmentlarini egallash",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "q": "Tovar siyosatining maqsadi nimadan iborat?",
+  "o": [
+   {
+    "t": "yangi tovar ishlab chiqarish",
+    "c": false
+   },
+   {
+    "t": "tovar variatsiyasi, tovar innovatsiyasiga alohida e’tiborni qaratish",
+    "c": false
+   },
+   {
+    "t": "yangi turdagi mahsulotlar ishlab chiqarish orqali ehtiyojni qondirish",
+    "c": false
+   },
+   {
+    "t": "aniq ehtiyojlarni qondiradigan tovarlarni bozorga taklif etishdan iborat",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "q": "Yangi tovar yaratish jarayonining birinchi bosqichi – bu ….",
+  "o": [
+   {
+    "t": "boshqaruv tahlili",
+    "c": false
+   },
+   {
+    "t": "boshqaruvni amalga oshirish",
+    "c": false
+   },
+   {
+    "t": "tovarni konstruktirlash",
+    "c": false
+   },
+   {
+    "t": "g’oyani yaratish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 74,
+  "q": "Sotish kanaliga kirishi mumkin bo’lgan vositachilar – bu …..",
+  "o": [
+   {
+    "t": "agentlar va xizmat ko’rsatish bo’yicha tijorat kompaniyalari",
+    "c": false
+   },
+   {
+    "t": "ulgurji savdogarlar va agentlar",
+    "c": false
+   },
+   {
+    "t": "ulgurji va chakana savdogarlar",
+    "c": false
+   },
+   {
+    "t": "ulgurji savdogarlar, chakana savdogarlar, agentlar va xizmat ko’rsatish bo’yicha tijorat kompaniyalari",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "q": "Tovarning hususiyatlariga qarab va narx darajasiga qarab duch kelishi mumkin muammolar bu - …..",
+  "o": [
+   {
+    "t": "tovarning dizayni yoqmasligi mumkin",
+    "c": false
+   },
+   {
+    "t": "tovarning narxi tannarxdan xaddan ziyod yuqori bo‘lishi mumkin",
+    "c": false
+   },
+   {
+    "t": "Xaridorning tovar xarid paytidagi muammolardir",
+    "c": true
+   },
+   {
+    "t": "tovar assortimenti ko‘pligidan",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "q": "Tovarlarni shaxsiy istemoli uchun eng zarur segmentatsiya mezonlari?",
+  "o": [
+   {
+    "t": "talabni o’rganish va bashorat qilish",
+    "c": false
+   },
+   {
+    "t": "geografik yosh-jins iqtisodiy: mulkiy yangi tovarlarga tasir",
+    "c": false
+   },
+   {
+    "t": "istemolda yuzaga kelgan ananalar yoki urf – odatlar",
+    "c": false
+   },
+   {
+    "t": "to’lovga layoqatli talab darajasi yoki istemolchining ehtiyojini to’liq qondirish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 77,
+  "q": "Ehtiyoj qanday aniqlanadi?",
+  "o": [
+   {
+    "t": "iste’molchilarning daromadiga qarab",
+    "c": false
+   },
+   {
+    "t": "bozordagi talab hajmiga qarab",
+    "c": false
+   },
+   {
+    "t": "raqobatchilar mahsulotiga bo‘lgan talab orqali",
+    "c": false
+   },
+   {
+    "t": "iste’molchilarning didi, istagi va xoxishi orqali",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "q": "Bozorda tovarning joylashtirishning asosiy maqsadi nimada?",
+  "o": [
+   {
+    "t": "yopiq o’ziga xos ehtiyojlarni qondiradigan yangi tovarni yaratish yoki innovatsion g’oyalar",
+    "c": false
+   },
+   {
+    "t": "samarali reklama kompaniyasini o’tkazish yoki tovar sotishda har xil aktsiyalardan foydalanish",
+    "c": false
+   },
+   {
+    "t": "qulay marketing rejasini shakllantirish yoki aniq marketing strategiyasini tanlash",
+    "c": false
+   },
+   {
+    "t": "istemolchida ishonchni shakllantirish, bunda biz mos keluvchi qarorni taklif etamiz va bozorda o’z istemolchilarimizga ega bo’lamiz",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "q": "Iste’molchilar tovar xarid paytida qanday muammolarga duch kelishi mumkin?",
+  "o": [
+   {
+    "t": "tovarning dizayni yoqmasligi mumkin",
+    "c": false
+   },
+   {
+    "t": "tovarning narxi tannarxdan xaddan ziyod yuqori bo‘lishi mumkin",
+    "c": false
+   },
+   {
+    "t": "tovar assortimenti ko‘pligidan",
+    "c": false
+   },
+   {
+    "t": "tovarning hususiyatlariga qarab va narx darajasiga qarab muammolarga duch kelishi mumkin",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "q": "Uy xo‘jaliklari va individual xaridorlarning o‘z ehtiyojlari uchun sotib oladigan barcha tovarlar va xizmatlarni o‘z ichiga oladigan bozor bu - ….",
+  "o": [
+   {
+    "t": "ishlab chiqarishga mo‘ljallangan barcha narsalar bozoridir",
+    "c": false
+   },
+   {
+    "t": "ish kuchi oldi-sotdi qilinadigan bozordir",
+    "c": false
+   },
+   {
+    "t": "moliya resursiga aylangan pul mablag‘lari va ularga tenglashtirilgan qimmatbaho qog‘ozlar bozori tushuniladi",
+    "c": false
+   },
+   {
+    "t": "Iste’mol tovarlari bozoridir",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "q": "Istemolchi uchun tovar qimmatdorligini aniqlash qanday amalga oshiriladi?",
+  "o": [
+   {
+    "t": "iste’molchilar bilan o’zaro munosabatlarini tuzish va ularni ushlab turishning ahamiyatining oshib borishi",
+    "c": false
+   },
+   {
+    "t": "korxona maqsadida bozorning nimaga muhtojligini aniqlash va kerakli mahsulotlar bilan ta’minlash",
+    "c": false
+   },
+   {
+    "t": "haridor ehtiyojini va uning muammolarini qondirish",
+    "c": false
+   },
+   {
+    "t": "iste’molchi tomonidan his qilinadigan qimmatdorlik (qiymat) mahsulotning umumiy qimmatdorligi bilan uning umumiy xarajatlar orasidagi farq sifatida aniqlanadi",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "q": "Tovar deb nimaga aytiladi?",
+  "o": [
+   {
+    "t": "Qayta ishlanadigan yarim fabrikat",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqariladigan buyum xarid qilinadigan material",
+    "c": false
+   },
+   {
+    "t": "Sotiladigan tayyor mahsulot",
+    "c": false
+   },
+   {
+    "t": "Zaruriyat va extiyojlarni qondiradigan va e’tiborni jalb qilish, xarid qilish, foydalanish yoki iste’mol qilish maqsadida bozorga taklif etiladigan barcha narsalar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "q": "Talab nima?",
+  "o": [
+   {
+    "t": "sotib olingan tovar",
+    "c": false
+   },
+   {
+    "t": "ishlab chiqarilgan tovarlarni iste’mol qilish",
+    "c": false
+   },
+   {
+    "t": "ehtiyojning asosiy qismi",
+    "c": false
+   },
+   {
+    "t": "haridorning sotib olish imkoniyatlari bilan ta’minlangan ehtiyoj",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "q": "Tovarning estetik ko’rsatkichlari nima?",
+  "o": [
+   {
+    "t": "uzoq muddat ishlatilishi",
+    "c": false
+   },
+   {
+    "t": "uning dizayni, jalb qilishi",
+    "c": false
+   },
+   {
+    "t": "iste’molchiga ta’sir qiluvchi uning dizayni, jalb qilishi",
+    "c": false
+   },
+   {
+    "t": "mahsulotning tashqi shakli va ko’rinishini, iste’molchiga ta’sir qiluvchi uning dizayni, jalb qilishi, ta’sirchanligi, xayajonlantiruvchanligi",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "q": "Narx belgilash usullari nimalardan iborat?",
+  "o": [
+   {
+    "t": "Daromadlarga ko’ra narx belgilash",
+    "c": false
+   },
+   {
+    "t": "Absolyut va nisbiy narx belgilash",
+    "c": false
+   },
+   {
+    "t": "Foydaga ko’ra narx belgilash",
+    "c": false
+   },
+   {
+    "t": "O’rtacha harajatlar foyda printsipi bo’yicha, ko’zlangan foyda normasini olishni ta’minlaydigan narx belgilash, chegarasi harajatlar buyicha belgilash",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "q": "Istе’mоl uchun yarоqsiz buyumlаrni insоn uchun fоydаli mаhsulоtgа аylаntirish bu:",
+  "o": [
+   {
+    "t": "ishlаb chiqarish",
+    "c": true
+   },
+   {
+    "t": "mahsulotni rеаlizаtsiya qilish",
+    "c": false
+   },
+   {
+    "t": "tоvаr ishlаb chiqaruvchilаr оrаsidа tоvаr аyirbоshlаsh",
+    "c": false
+   },
+   {
+    "t": "sоtish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 87,
+  "q": "Tоvаr bоzоri nimаni аnglаtаdi?",
+  "o": [
+   {
+    "t": "tоvаr ishlаb chiqaruvchilаr оrаsidа tоvаr аyirbоshlаshni",
+    "c": true
+   },
+   {
+    "t": "tоvаr ishlаb chiqarish vа ishlаb chiqarishni kооpеrаtsiyalаshni",
+    "c": false
+   },
+   {
+    "t": "istе’mоlishlаb chiqarishni iхtisоslаshishi vа охirgi istе’mоlni",
+    "c": false
+   },
+   {
+    "t": "iqtisodiy mahsulotning turli turlаrini yarаtish jаrаyonini",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 88,
+  "q": "Bоzоr bаrqаrоrligi ………….. dеb аtаlаdi.",
+  "o": [
+   {
+    "t": "tаlаb vа tаklif оrаsidаgi muvоfiqlik",
+    "c": true
+   },
+   {
+    "t": "tаlаbning tаklifdаn ustunligi",
+    "c": false
+   },
+   {
+    "t": "tаlаb vа tаklifning muvоzаnаti",
+    "c": false
+   },
+   {
+    "t": "tаklifning tаlаbdаn ustunligi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "q": "Bоzоrning tаrkibiy qismigа qаysilаr kirаdi?",
+  "o": [
+   {
+    "t": "tоvаr vа pul, sоtuvchi vа хаridоrlаr",
+    "c": true
+   },
+   {
+    "t": "sоtuvchi vа хаridоrlаr",
+    "c": false
+   },
+   {
+    "t": "tоvаr vа pul",
+    "c": false
+   },
+   {
+    "t": "хizmаtlаr, tоvаr vа pul",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 90,
+  "q": "Tаdbirkоrlik fаоliyatining оb’еkti nimа?",
+  "o": [
+   {
+    "t": "tоvаr, mahsulot, хizmаt",
+    "c": true
+   },
+   {
+    "t": "shеrik, tаdbirkоr, istе’mоlchi",
+    "c": false
+   },
+   {
+    "t": "dаvlаt",
+    "c": false
+   },
+   {
+    "t": "dаvlаt, tаdbirkоr",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "q": "Tоvаrning hаyotiylik tsikllаrdаn tаshkil tоpgаn bosqichlаrini bеlgilаb bеring.",
+  "o": [
+   {
+    "t": "tоvаrni bоzоrgа kiritish bosqichi, pаsаyish bosqichi, o’sish bosqichi, yеtuklik bosqichi",
+    "c": true
+   },
+   {
+    "t": "tоvаrni bоzоrgа kiritish bosqichi, pаsаyish bosqichi",
+    "c": false
+   },
+   {
+    "t": "o’sish bosqichi, yеtuklik bosqichi",
+    "c": false
+   },
+   {
+    "t": "tоvаrning kоmmеrtsiаlizаtsiya bosqichi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "q": "Mahsulot sifаtigа bаhоni kim bеrаdi?",
+  "o": [
+   {
+    "t": "ekspеrtlаr",
+    "c": true
+   },
+   {
+    "t": "rеklаmа bеruvchi",
+    "c": false
+   },
+   {
+    "t": "istе’mоlchi",
+    "c": false
+   },
+   {
+    "t": "istе’mоlchi, rеklаmа bеruvchi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "q": "Оmmаviy rеklаmа nimаgа mo’ljаllаngаn?",
+  "o": [
+   {
+    "t": "tоvаrning bоzоrdа yurishigа, sоtish хаjmini kеngаytirish",
+    "c": true
+   },
+   {
+    "t": "istе’mоlchining mahsulot bilаn tаnishib chiqishigа",
+    "c": false
+   },
+   {
+    "t": "rаqоbаtbаrdоshlikning ko’tаrish uchun",
+    "c": false
+   },
+   {
+    "t": "mahsulotni sоtish uchun",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "q": "Ishlаb chiqarish – bu …",
+  "o": [
+   {
+    "t": "ishlаb chiqarish sаmаrаdоrligining ko’rsаtkichi, fоydаlаnilgаn rеsurslаrning mahsulot birligidа ifоdаlаydigаn jarayon",
+    "c": true
+   },
+   {
+    "t": "хаqiqiy ishning хаqiqiy ishchilаr tоmоnidаn bоshqаrilishi",
+    "c": false
+   },
+   {
+    "t": "sаvdоning kаttа хаjmi",
+    "c": false
+   },
+   {
+    "t": "rаqоbаt shаrоitidа tаshkilоt yashаb qоlishi vа muvаffаqqiyat qоzоnishi uchun muhim bo’lgаn оmil",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 95,
+  "q": "Tехnоlоgiya – bu:",
+  "o": [
+   {
+    "t": "хоm-аshyo, mаtеriаllаr vа ахbоrоtni qаytа ishlаsh usullаri yigindisi",
+    "c": true
+   },
+   {
+    "t": "tехnikа, аsоsiy ishlаb chiqarish vоsitаlаri yigindisi",
+    "c": false
+   },
+   {
+    "t": "sifаtli vа аrzоn tаyyor mahsulotlаr ishlаb chiqarish",
+    "c": false
+   },
+   {
+    "t": "qo’llаnilаdigаn mеhnаt prеdmеtlаri yigindisi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "q": "Tоvаrni bоzоrdа qаndаy jоylаshtirish turi muvаffаqiyat kеltirаdi?",
+  "o": [
+   {
+    "t": "Tоvаrni аktiv jоylаshtirish turi",
+    "c": true
+   },
+   {
+    "t": "Tоvаrni pаssiv jоylаshtirish turi",
+    "c": false
+   },
+   {
+    "t": "Tоvаrni jоylаshtirish",
+    "c": false
+   },
+   {
+    "t": "Tоvаrlаrni o’z хоlichа jоylаshtirish turi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "q": "Bоzоrdа tоvаrni nаrхi qаndаy bo’lishi kеrаk?",
+  "o": [
+   {
+    "t": "Iqtisоdiy аsоslаngаn",
+    "c": true
+   },
+   {
+    "t": "Pаst",
+    "c": false
+   },
+   {
+    "t": "Yuqоri",
+    "c": false
+   },
+   {
+    "t": "O’rtаchа",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "q": "Tоvаrni nimа vujudgа kеltirаdi?",
+  "o": [
+   {
+    "t": "Tаlаb vа tаklif",
+    "c": true
+   },
+   {
+    "t": "Tаklif",
+    "c": false
+   },
+   {
+    "t": "Tаlаb",
+    "c": false
+   },
+   {
+    "t": "G’оya",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "q": "Tоvаr nimа?",
+  "o": [
+   {
+    "t": "Eхtiyojni yoki muхtоjlikni qоndirа оlаdigаn hаmdа bоzоrgа e’tibоrni tоrtish, sоtib оlish, ishlаtish yoki istе’mоl qilish mаqsаdidа tаklif etilgаn bаrchа nаrsаlаrdir",
+    "c": true
+   },
+   {
+    "t": "Sоtish uchun ishlаb chiqarilgan bаrchа nаrsаlаr",
+    "c": false
+   },
+   {
+    "t": "Tоvаr аyrbоshlаnаdigаn jоy",
+    "c": false
+   },
+   {
+    "t": "Istе’mоl qilish uchun chiqаrilgаn mоllаrdir",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "q": "Оmbоrlаr tоvаr еtkаzib bеrishning eng ilg’оr usuli",
+  "o": [
+   {
+    "t": "Mаrkаzlаshgаn",
+    "c": true
+   },
+   {
+    "t": "Trаnzit",
+    "c": false
+   },
+   {
+    "t": "Оmbоr",
+    "c": false
+   },
+   {
+    "t": "Mаrkаzlаshmаgаn",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "q": "Iste’mol tovarlari qanday turkumlanadi?",
+  "o": [
+   {
+    "t": "Yarim fabrikatlar talabga ega tovarlar",
+    "c": false
+   },
+   {
+    "t": "Kraxmal, shakar va qandolat mahsulotlari talabga ega tovarlar",
+    "c": false
+   },
+   {
+    "t": "Meva va sabzavot talabga ega tovarlar",
+    "c": false
+   },
+   {
+    "t": "Kundalik extiyoj tovarlari, oldindan tanlab olinadigan tovarlar, aloxida talabga ega tovarlar, passiv talabga ega tovarlar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "q": "“Xaridor bozori” sharoitida kimning talabi ustuvor hisoblanadi?",
+  "o": [
+   {
+    "t": "Oluvchini",
+    "c": true
+   },
+   {
+    "t": "Yetqazib beruvchini",
+    "c": false
+   },
+   {
+    "t": "Ekspeditorni",
+    "c": false
+   },
+   {
+    "t": "Sotuvchini",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "q": "Odamlar va yuk tashishni amalgam oshiruvchi ishlab chiqarish tarmog’i – bu…",
+  "o": [
+   {
+    "t": "Transport",
+    "c": true
+   },
+   {
+    "t": "Ishlab chiqarish",
+    "c": false
+   },
+   {
+    "t": "Yetqazish",
+    "c": false
+   },
+   {
+    "t": "Xizmat ko’rsatish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "q": "Moddiy zahiralar yana qanday ataladi?",
+  "o": [
+   {
+    "t": "Tayyor maxsulot zahiralari",
+    "c": true
+   },
+   {
+    "t": "Ehtiyot zahiralari",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqarish zahiralari",
+    "c": false
+   },
+   {
+    "t": "Joriy zahiralar",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "q": "Iste'molchi marketingining maqsadi nima?",
+  "o": [
+   {
+    "t": "iste'molchilar huquqlarini himoya qilish",
+    "c": true
+   },
+   {
+    "t": "ijtimoiy-siyosiy faoliyat",
+    "c": false
+   },
+   {
+    "t": "umummilliy marketing",
+    "c": false
+   },
+   {
+    "t": "korxona miqyosida marketing",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "q": "Marketing faoliyatida marketing axboroti nima uchun zarur?",
+  "o": [
+   {
+    "t": "marketing faoliyatida muayyan qarorlar qabul qilish, noaniqliklarni aniqlashtirish va risklarni kamaytirish",
+    "c": true
+   },
+   {
+    "t": "mijozlar talablariga javob beradigan mahsulot modellarining nusxalarini yaratish bo'yicha ilmiy-tadqiqot va tajriba-konstruktorlik ishlarini olib borish",
+    "c": false
+   },
+   {
+    "t": "iste'molchilar huquqlarini himoya qilish",
+    "c": false
+   },
+   {
+    "t": "zamonaviy telekommunikatsiya vositalaridan foydalanish, iste'molchilar bilan individual munosabatlar o'rnatish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "q": "Bozor segmenti nima?",
+  "o": [
+   {
+    "t": "bir xil, o'xshash ehtiyojlari, bozor xatti-harakatlari, Marketing vositalarining ta'siriga munosabati bo'lgan iste'molchilar guruhi",
+    "c": true
+   },
+   {
+    "t": "bir yoki bir nechta shunga o'xshash mahsulotlarni taklif qiluvchi kompaniyalar egallagan bozor ulushi",
+    "c": false
+   },
+   {
+    "t": "tovarlarni sotish imkoniyatlari iste'molchilarning xarid qobiliyati bilan belgilanadi",
+    "c": false
+   },
+   {
+    "t": "talablari qondirilmaydigan iste'molchilar guruhi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "q": "Mahsulotning hayot aylanishi tushunchasi birinchi marta qachon va kim tomonidan tuzilgan?",
+  "o": [
+   {
+    "t": "1965, T. Levitt",
+    "c": true
+   },
+   {
+    "t": "1950, V. Smit",
+    "c": false
+   },
+   {
+    "t": "1920, F. Kotler",
+    "c": false
+   },
+   {
+    "t": "1960, P. Druker",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "q": "Mahsulot hayotiy siklining qaysi bosqichida kompaniya foydasi maksimal darajaga etadi?",
+  "o": [
+   {
+    "t": "Oʻsish",
+    "c": true
+   },
+   {
+    "t": "Bozorgakirish",
+    "c": false
+   },
+   {
+    "t": "Yetuklik",
+    "c": false
+   },
+   {
+    "t": "Chiqish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "q": "Narx siyosati - ... .",
+  "o": [
+   {
+    "t": "narx masalalarini kompaniya maqsadi, mo'ljallangan bozori, pozitsiyasi, imidji va marketing aralashmasi bilan bog'laydigan tizim",
+    "c": true
+   },
+   {
+    "t": "tovarlar narxlari, xizmatlar tariflari, to'lovlar, kreditlar, sug'urta foizlari va narxlarning boshqa shakllari va ularning ta'siri",
+    "c": false
+   },
+   {
+    "t": "kompaniyaning tovar va xizmatlariga narx belgilash jarayoni",
+    "c": false
+   },
+   {
+    "t": "ulgurji va chakana narxlarni, narxlarni oshirish va chegirmalarni aniqlash jarayoni",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "q": "Narxlarni belgilash usullari. To'g'ri javobni toping?",
+  "o": [
+   {
+    "t": "Xarajatga asoslangan narx, talabga asoslangan narx va raqobatga asoslangan narx",
+    "c": true
+   },
+   {
+    "t": "tenderga asoslangan narx, foydaga asoslangan narx",
+    "c": false
+   },
+   {
+    "t": "xarajatga asoslangan narxlash, shartnoma bahosi",
+    "c": false
+   },
+   {
+    "t": "talab va taklif asosida, tender asosida",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "q": "Qachon korxonalar tovarlarni eng yuqori narxlarda sotadilar?",
+  "o": [
+   {
+    "t": "tovarlarga talab yuqori bo'lganda",
+    "c": true
+   },
+   {
+    "t": "raqobatchilar kam bo'lganda",
+    "c": false
+   },
+   {
+    "t": "monopoliya mavjud bo'lganda",
+    "c": false
+   },
+   {
+    "t": "zaxiralar kam bo'lganda",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "q": "Qanday vaziyatda yutuq strategiyasi qo'llaniladi?",
+  "o": [
+   {
+    "t": "kompaniya ommaviy iste'molga qaratilgan yangi mahsulotni bozorga chiqarganda",
+    "c": true
+   },
+   {
+    "t": "tezda yangi bozorlarga kirish",
+    "c": false
+   },
+   {
+    "t": "Bozorga yangi mahsulotni chiqarish bosqichida",
+    "c": false
+   },
+   {
+    "t": "Mahsulot noyob xususiyatlarga ega bo'lganda",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "q": "Raqobatbardosh narx deganda nimani tushunasiz?",
+  "o": [
+   {
+    "t": "iste'molchilarga xarid qilishda savdolashish imkonini beruvchi narxlar",
+    "c": true
+   },
+   {
+    "t": "uzoq vaqt davomida o'zgarmaydigan narxlar",
+    "c": false
+   },
+   {
+    "t": "narxlar barcha iste'molchilar uchun bir xil",
+    "c": false
+   },
+   {
+    "t": "bir mahsulot oralig'idagi narxlar",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "q": "Tovarlar harakati nima?",
+  "o": [
+   {
+    "t": "tovarlarni ishlab chiqarish joyidan iste'mol qilish joyiga jismoniy harakati, bu ularni joylashtirish, saqlash, jo'natish, tashish, yuklash, tushirish va zaxiralarni shakllantirish jarayonidir.",
+    "c": true
+   },
+   {
+    "t": "tovar ishlab chiqaruvchidan iste'molchigacha bo'lgan vaqt va makonda tovarlar harakatini amalga oshiruvchi va mulkiy huquqlarga ega bo'lgan tashkilotlar, korxonalar va jismoniy shaxslar majmui.",
+    "c": false
+   },
+   {
+    "t": "bu ishlab chiqarilgan tovarlarni iste'molchilarga etkazib berish faoliyati",
+    "c": false
+   },
+   {
+    "t": "bu mahsulot haqidagi ma'lumotlarni iste'molchilarga etkazish va o'zlashtirish, iste'molchilar bilan aloqa o'rnatish faoliyati",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "q": "Shaxsiy savdo nima?",
+  "o": [
+   {
+    "t": "potentsial mijozlarga yuzma-yuz vaziyatda mahsulotlarni taqdim etish va sotish va ular bilan uzoq muddatli munosabatlarni o'rnatishga qaratilgan jarayon",
+    "c": true
+   },
+   {
+    "t": "ma'lum bir maqsad sari yo'naltirilgan ma'lumot, ma'lum va nomli manba tomonidan to'langan joyda tarqatiladi",
+    "c": false
+   },
+   {
+    "t": "muayyan tovarlarni sotib olishni rag'batlantirishga qaratilgan rag'batlantirish choralari majmui",
+    "c": false
+   },
+   {
+    "t": "jamoatchilik bilan aloqa o'rnatish va jamoatchilik fikrini tashkil etish, korxona va uning mahsulotlariga nisbatan yaxshi munosabatni shakllantirish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "q": "Reklama beruvchi kim?",
+  "o": [
+   {
+    "t": "reklamani tayyorlash va tarqatishga buyurtma beruvchi shaxs",
+    "c": true
+   },
+   {
+    "t": "reklama tayyorlash uchun to'liq yoki qisman javobgar bo'lgan shaxs",
+    "c": false
+   },
+   {
+    "t": "reklama vositalari orqali reklama tarqatuvchi shaxs",
+    "c": false
+   },
+   {
+    "t": "reklama yo'naltirilgan shaxs yoki shaxslar guruhi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "q": "Reklamaning yolg'on ekanligini qaysi organ hal qiladi?",
+  "o": [
+   {
+    "t": "O‘zbekiston Respublikasi Monopoliyaga barham berish va raqobatni rivojlantirish davlat qo‘mitasi",
+    "c": true
+   },
+   {
+    "t": "iste'molchilar huquqlarini himoya qilish jamiyati",
+    "c": false
+   },
+   {
+    "t": "O‘zbekiston Respublikasi Savdo-sanoat palatasi",
+    "c": false
+   },
+   {
+    "t": "Tabiatni muhofaza qilish davlat qo'mitasi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 119,
+  "q": "Filipp Kotler marketingni qanday ta'riflaydi?",
+  "o": [
+   {
+    "t": "Marketing - bu tovarlarni yaratish, taklif qilish va ayirboshlashga asoslangan ma'lum shaxslar va guruhlarning ehtiyojlari va talablarini qondirishga qaratilgan iqtisodiy va boshqaruv jarayoni",
+    "c": true
+   },
+   {
+    "t": "Marketingning maqsadi savdo faoliyatini bartaraf etishdir. Uning maqsadi mijozni mahsulot va xizmatlar uning ehtiyojlariga to'liq mos keladigan va oxir-oqibat o'zini sotishi uchun o'rganish va tushunishdir",
+    "c": false
+   },
+   {
+    "t": "Marketing - bu raqobat muhitida kompaniyaning strategiyasi va taktikasini belgilaydigan zamonaviy biznes falsafasi",
+    "c": false
+   },
+   {
+    "t": "Marketingning mohiyati odamlar va tashkilotlarning ehtiyojlarini qondirish maqsadida tovarlar va xizmatlar ishlab chiqarishni rejalashtirish va amalga oshirish, narxlarni belgilash, tovarlar harakati va sotishni tashkil etishdir.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 120,
+  "q": "Jahon bozori nima?",
+  "o": [
+   {
+    "t": "Xalqaro mavjud va potentsial xaridorlar yig'indisi",
+    "c": true
+   },
+   {
+    "t": "Bu xalqaro sotuvchilar ishtirok etadigan joy.",
+    "c": false
+   },
+   {
+    "t": "Bu xaridorlar va raqobatchilar yig'iladigan joy.",
+    "c": false
+   },
+   {
+    "t": "Bu tovarlarni joylashtirish uchun joy.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "q": "Bozorlarning qanday turlari mavjud?",
+  "o": [
+   {
+    "t": "Sotuvchi bozori.",
+    "c": false
+   },
+   {
+    "t": "Xaridor bozori",
+    "c": false
+   },
+   {
+    "t": "Jahon, mintaqaviy, milliy, mahalliy, ayrim tovarlar, xizmatlar bozori",
+    "c": true
+   },
+   {
+    "t": "Sotuvchi va iste'mol bozori",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "q": "Bozorning \"qiroli\" kim?",
+  "o": [
+   {
+    "t": "Raqobatchi.",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqaruvchi",
+    "c": false
+   },
+   {
+    "t": "Xaridor.",
+    "c": true
+   },
+   {
+    "t": "Raqobatchi va iste'molchi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "q": "Raqobat nima?",
+  "o": [
+   {
+    "t": "Xaridorlar o'rtasidagi kurash - bu faoliyat",
+    "c": false
+   },
+   {
+    "t": "Sotuvchilar va xaridorlar o'rtasidagi kurash",
+    "c": false
+   },
+   {
+    "t": "Bu bir maqsadga erishish uchun kurashayotgan bir necha kishining faoliyati",
+    "c": true
+   },
+   {
+    "t": "Iste'molchilar o'rtasidagi kurash",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "q": "Bozordagi narxni qanday omillar aniqlaydi?",
+  "o": [
+   {
+    "t": "Talab, ishlab chiqarish, marketing va boshqa xarajatlar natijasida",
+    "c": true
+   },
+   {
+    "t": "Marketing xarajatlari omili natijasida",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqarish natijalari omili natijasida",
+    "c": false
+   },
+   {
+    "t": "Faqat talab omili natijasida",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "q": "Narxlarning oshishiga qanday omillar ta'sir qiladi?",
+  "o": [
+   {
+    "t": "Davlat ta'siri.",
+    "c": false
+   },
+   {
+    "t": "Talab taklifdan, ish haqi mexnat unumdorligidan",
+    "c": true
+   },
+   {
+    "t": "Taklifning talabdan oshib ketishi",
+    "c": false
+   },
+   {
+    "t": "Haddan tashqari xarajatlar inflyatsiyasi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "q": "Bozordagi talab darajasiga qarab, unga qanday marketing turlari mos keladi?",
+  "o": [
+   {
+    "t": "Marketingning sakkiz turi mavjud",
+    "c": true
+   },
+   {
+    "t": "Marketingning ikki turi mavjud",
+    "c": false
+   },
+   {
+    "t": "Marketingning besh turi mavjud",
+    "c": false
+   },
+   {
+    "t": "Marketingning uch turi mavjud",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "q": "Ayirboshlash nima?",
+  "o": [
+   {
+    "t": "Bozorda tovarlar harakati",
+    "c": false
+   },
+   {
+    "t": "Iste'molchilarning bozordan mahsulot olish uchun qiladigan harakatlari",
+    "c": false
+   },
+   {
+    "t": "Boshqa odamdan xohlagan narsa evaziga biror narsa taklif qilish harakati.",
+    "c": true
+   },
+   {
+    "t": "Bozorda xizmatlarning harakati",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "q": "Zaruriyat nima?",
+  "o": [
+   {
+    "t": "Bu odamning biror narsaga bo'lgan istagi",
+    "c": false
+   },
+   {
+    "t": "Bu odam nimanidir talab qiladi",
+    "c": false
+   },
+   {
+    "t": "Odamlarning biror narsaga munosabati",
+    "c": false
+   },
+   {
+    "t": "Insonning madaniy darajasiga qarab o'ziga xos shaklga ega bo'lgan ehtiyoj",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "q": "Talab nima?",
+  "o": [
+   {
+    "t": "Odamga biror narsa yetishmasligi",
+    "c": false
+   },
+   {
+    "t": "Bu xarid qobiliyatiga bo'lgan ehtiyoj",
+    "c": true
+   },
+   {
+    "t": "Bu odamni qandaydir mahsulotga muhtoj qiladi.",
+    "c": false
+   },
+   {
+    "t": "Ehtiyojning qondirilgan qismi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "q": "Jahon bozori nima?",
+  "o": [
+   {
+    "t": "Xalqaro mavjud va potentsial xaridorlar yig'indisi",
+    "c": true
+   },
+   {
+    "t": "Bu xalqaro sotuvchilar ishtirok etadigan joy.",
+    "c": false
+   },
+   {
+    "t": "Bu xaridorlar va raqobatchilar yig'iladigan joy.",
+    "c": false
+   },
+   {
+    "t": "Bu tovarlarni joylashtirish uchun joy.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "q": "Bozorlarning qanday turlari mavjud?",
+  "o": [
+   {
+    "t": "Sotuvchi bozori.",
+    "c": false
+   },
+   {
+    "t": "Xaridor bozori",
+    "c": false
+   },
+   {
+    "t": "Jahon, mintaqaviy, milliy, mahalliy, ayrim tovarlar, xizmatlar bozori",
+    "c": true
+   },
+   {
+    "t": "Sotuvchi va iste'mol bozori",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "q": "Bozorda \"xo’jayin\" kim?",
+  "o": [
+   {
+    "t": "Raqobatchi.",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqaruvchi",
+    "c": false
+   },
+   {
+    "t": "Xaridor.",
+    "c": true
+   },
+   {
+    "t": "Raqobatchi va iste'molchi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "q": "Raqobat qanday faoliyat?",
+  "o": [
+   {
+    "t": "Xaridorlar o'rtasidagi kurash - bu faoliyat",
+    "c": false
+   },
+   {
+    "t": "Sotuvchilar va xaridorlar o'rtasidagi kurash",
+    "c": false
+   },
+   {
+    "t": "Bu bir maqsadga erishish uchun kurashayotgan bir necha kishining faoliyati",
+    "c": true
+   },
+   {
+    "t": "Iste'molchilar o'rtasidagi kurash",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "q": "Bozordagi narxga ta’sir etuvchi omillar qaysilar?",
+  "o": [
+   {
+    "t": "Talab, ishlab chiqarish, marketing va boshqa xarajatlar natijasida",
+    "c": true
+   },
+   {
+    "t": "Marketing xarajatlari omili natijasida",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqarish natijalari omili natijasida",
+    "c": false
+   },
+   {
+    "t": "Faqat talab omili natijasida",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "q": "Narxlarning oshishiga qanday omillar ta'sir qiladi?",
+  "o": [
+   {
+    "t": "Davlat ta'siri.",
+    "c": false
+   },
+   {
+    "t": "Talab taklifdan, ish haqi mexnat unumdorligidan",
+    "c": true
+   },
+   {
+    "t": "Taklifning talabdan oshib ketishi",
+    "c": false
+   },
+   {
+    "t": "Haddan tashqari xarajatlar inflyatsiyasi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "q": "Bozordagi talab darajasiga qarab, unga qanday marketing turlari mavjud?",
+  "o": [
+   {
+    "t": "Marketingning sakkiz turi mavjud",
+    "c": true
+   },
+   {
+    "t": "Marketingning ikki turi mavjud",
+    "c": false
+   },
+   {
+    "t": "Marketingning besh turi mavjud",
+    "c": false
+   },
+   {
+    "t": "Marketingning uch turi mavjud",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "q": "Qanday harakat ayirboshlash deyiladi?",
+  "o": [
+   {
+    "t": "Bozorda tovarlar harakati",
+    "c": false
+   },
+   {
+    "t": "Iste'molchilarning bozordan mahsulot olish uchun qiladigan harakatlari",
+    "c": false
+   },
+   {
+    "t": "Boshqa odamdan xohlagan narsa evaziga biror narsa taklif qilish harakati.",
+    "c": true
+   },
+   {
+    "t": "Bozorda xizmatlarning harakati",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "q": "Iste’molchilar xulq-atvorida zaruriyat nima?",
+  "o": [
+   {
+    "t": "Bu odamning biror narsaga bo'lgan istagi",
+    "c": false
+   },
+   {
+    "t": "Bu odam nimanidir talab qiladi",
+    "c": false
+   },
+   {
+    "t": "Odamlarning biror narsaga munosabati",
+    "c": false
+   },
+   {
+    "t": "Insonning madaniy darajasiga qarab o'ziga xos shaklga ega bo'lgan ehtiyoj",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "q": "Iste’molchilar talabi bu -",
+  "o": [
+   {
+    "t": "Odamga biror narsa yetishmasligi",
+    "c": false
+   },
+   {
+    "t": "Bu xarid qobiliyatiga bo'lgan ehtiyoj",
+    "c": true
+   },
+   {
+    "t": "Bu odamni qandaydir mahsulotga muhtoj qiladi.",
+    "c": false
+   },
+   {
+    "t": "Ehtiyojning qondirilgan qismi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "q": "Bozordagi muloqot -",
+  "o": [
+   {
+    "t": "Bu bozorda ma'lum bir vaziyat.",
+    "c": false
+   },
+   {
+    "t": "Bu bozorda talabning isishi",
+    "c": false
+   },
+   {
+    "t": "Bu iste'molga yo'naltirilgan xabar",
+    "c": true
+   },
+   {
+    "t": "Bu bozordagi narxning isishi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "q": "Marketing aralashmasi qanday elementlardan iborat?",
+  "o": [
+   {
+    "t": "Mahsulot-narx-tarqatish-aloqa-harakati-boshqalar",
+    "c": true
+   },
+   {
+    "t": "Tarqatish-siljish-narx-raqobatchi",
+    "c": false
+   },
+   {
+    "t": "Brend-narx-muloqot",
+    "c": false
+   },
+   {
+    "t": "Brend va narx",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "q": "Marketing axborotining asosiy ob'ektlari nimalardan iborat?",
+  "o": [
+   {
+    "t": "Brend va narx, tarqatish kanallari",
+    "c": false
+   },
+   {
+    "t": "Mahsulot, iste'molchi, raqobatchi, tarqatish kanallari, reklama va aloqa kanallari.",
+    "c": true
+   },
+   {
+    "t": "Brend, iste'molchi va raqobatchi",
+    "c": false
+   },
+   {
+    "t": "Brend, narx va aloqa kanallari",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "q": "Bozorni segmentlarga ajratish -",
+  "o": [
+   {
+    "t": "Bu bozorning xaridorlarning ma'lum guruhlariga bo'linishi.",
+    "c": true
+   },
+   {
+    "t": "Bozorni talab qilinadigan tovarlar guruhlariga bo'lish",
+    "c": false
+   },
+   {
+    "t": "Bu bozorning mahsulot guruhlariga bo'linishi.",
+    "c": false
+   },
+   {
+    "t": "Bu bozordagi raqobatchilarni turli guruhlarga bo'lishdan iborat.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "q": "Bozorda qaysi turdagi mahsulotni joylashtirish muvaffaqiyatga olib keladi?",
+  "o": [
+   {
+    "t": "Mahsulotni faol joylashtirish turi",
+    "c": true
+   },
+   {
+    "t": "Passiv mahsulotni joylashtirish turi",
+    "c": false
+   },
+   {
+    "t": "Brendni joylashtirish.",
+    "c": false
+   },
+   {
+    "t": "Tovarlarning o'z-o'zini joylashtirish turi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "q": "Marketing axborotini asosiy ob'ektlari nimalar?",
+  "o": [
+   {
+    "t": "Tovar, iste'molchi, raqobatchi, taqsimot kanallari, siljitish hamda kommunikasiya kanallari.",
+    "c": true
+   },
+   {
+    "t": "Tovar va narx.",
+    "c": false
+   },
+   {
+    "t": "Tovar, iste'molchi va raqobatchi.",
+    "c": false
+   },
+   {
+    "t": "Tovar, narx va siljitish kanallari.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "q": "Bozor segmentasiyasi nima?",
+  "o": [
+   {
+    "t": "Bu bozorni aniq xaridorlar guruhiga boʻlishidir.",
+    "c": true
+   },
+   {
+    "t": "Bozorni talabga ega boʻlgan tovarlar guruhiga boʻlish.",
+    "c": false
+   },
+   {
+    "t": "Bu bozorni tovar guruhlariga boʻlishdir.",
+    "c": false
+   },
+   {
+    "t": "U bozorda raqobatchilarni turli guruhlarga boʻlinishidir.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "q": "Marketing kompleksini eng muxim elementi nima?",
+  "o": [
+   {
+    "t": "Tovar yoki xizmat.",
+    "c": true
+   },
+   {
+    "t": "Narx.",
+    "c": false
+   },
+   {
+    "t": "Reklama.",
+    "c": false
+   },
+   {
+    "t": "Raqobatchi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "q": "Reklama qanday boʻlishi kerak?",
+  "o": [
+   {
+    "t": "Aniq, xaqiqatli, ishontiruvchi, qiziqarli, jozibali hamda jalb etuvchi.",
+    "c": true
+   },
+   {
+    "t": "Bir yoqlamali, monoton, qiziqarsiz.",
+    "c": false
+   },
+   {
+    "t": "Mavxum, asoslanmagan, chalgʻitadigan.",
+    "c": false
+   },
+   {
+    "t": "U kishilarni chalgʻitadigan boʻlishi kerak.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "q": "Tovarni nima vujudga keltiradi?",
+  "o": [
+   {
+    "t": "Talab va taklif.",
+    "c": true
+   },
+   {
+    "t": "Taklif.",
+    "c": false
+   },
+   {
+    "t": "Talab.",
+    "c": false
+   },
+   {
+    "t": "Gʻoya.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "q": "«Sotuvchi bozori» nima?",
+  "o": [
+   {
+    "t": "Talabni taklifdan koʻp boʻlishi.",
+    "c": true
+   },
+   {
+    "t": "Talab hamda taklifni bir xil boʻlishi.",
+    "c": false
+   },
+   {
+    "t": "Taklifni talabdan koʻp boʻlishi.",
+    "c": false
+   },
+   {
+    "t": "Ehtiyojni talabdan kam boʻlishi.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "q": "Marketing rejasi bu.....",
+  "o": [
+   {
+    "t": "Maqsadlar, marketing strategiyasi, marketing kompleksi dasturi, sotish dasturi xamda iqtisodiy hisob-kitoblar yoritilgan xujjat.",
+    "c": true
+   },
+   {
+    "t": "Marketing strategiyasi yoritilgan xujjat.",
+    "c": false
+   },
+   {
+    "t": "Maqsadlar, marketing strategiyasi va sotish dasturi yoritilgan xujjat.",
+    "c": false
+   },
+   {
+    "t": "Marketing taktikasi yoritilgan xujjat.",
+    "c": false
+   },
+   {
+    "t": "Iste'molchini tahlil etish qanday tarkibiy qismlardan iborat?",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "q": "Marketing asosiy tamoyillari nimalardan iborat.",
+  "o": [
+   {
+    "t": "Bozorni bilish, bozorga moslashish, bozorga tasir utkazish.",
+    "c": true
+   },
+   {
+    "t": "Uzluksiz, davriylik, doimiylik.",
+    "c": false
+   },
+   {
+    "t": "Oʻzaro alokadorlik ,dinamiklik,oʻzaro bog’liqlik.",
+    "c": false
+   },
+   {
+    "t": "Oʻzaro tuldiruvchanlik, oʻzaro bog’liqlik, usuvchanlik.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "q": "Strategik marketingida eng umumiy koʻrinishda marketing strategiyasi deganda nima tushuniladi?",
+  "o": [
+   {
+    "t": "Firma imkoniyatlarini bozor talablari darajasiga moslashtirish",
+    "c": true
+   },
+   {
+    "t": "Ishlab chiqarishni toʻg’ri tashkil etish.",
+    "c": false
+   },
+   {
+    "t": "Taqsimot va ayirboshlashni muvofikligini ta'mimnlash",
+    "c": false
+   },
+   {
+    "t": "Sotishni ragbatlantirish.",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "q": "Firmaning tovar strategiyasi qanday strategiyalarni uz ichiga olishi mumkin?",
+  "o": [
+   {
+    "t": "Imidj variasiyasi, ixtisoslashtirish",
+    "c": false
+   },
+   {
+    "t": "tovar innovasiyasi strategiyasi; tovar variasiyasi strategiyasi; tovar eliminasiyasi strategiyasi",
+    "c": true
+   },
+   {
+    "t": "tovar eliminasiyasi strategiyasi; navni oʻzgartirish, tovar diversifikasiyasi",
+    "c": false
+   },
+   {
+    "t": "tovar differensiasiyasi, tovar innovasiyasi strategiyasi, tovar diversifikasiyasi;",
+    "c": false
+   },
+   {
+    "t": "tovar eliminasiyasi strategiyasi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "q": "Xizmatlar bozorida “Tovar - bozor” matrisasida qanday strategiyalar mavjud:",
+  "o": [
+   {
+    "t": "bozorga kirib borish, tovarning rivojlanishi, bozorning rivojlanishi, diversifikasiyasi",
+    "c": true
+   },
+   {
+    "t": "tovar diversifikasiyasi; tovar differensiasiyasi; tovar variasiyasi, tovar eliminasiyasi",
+    "c": false
+   },
+   {
+    "t": "bozorga kirib borish; bozorning rivojlanishi; tovar diversifikasiyasi",
+    "c": false
+   },
+   {
+    "t": "tovarni rivojlantirish; tovarni diversifikasiyasi; tovar differensiyasi; yangi bozorni rivojlantirish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "q": "Firmalarni innovasiya jarayoni qanday bosqichlarni o’z ichiga oladi?",
+  "o": [
+   {
+    "t": "gʻoyani izlab topish, goyani tanlash, tovarni ishlab chiqish",
+    "c": false
+   },
+   {
+    "t": "gʻoyani tanlash, iqtisodiy tahlil, tovarni ishlab chiqish",
+    "c": false
+   },
+   {
+    "t": "yangi tovar haqidagi gʻoyalarni izlab topish, gʻoyalarni tanlash; iqtisodiy tahlil, tovarni ishlab chiqish, tovarni bozor sharoitlarida sinab koʻrish, tovarni yangi bozorga kiritish",
+    "c": true
+   },
+   {
+    "t": "gʻoyani izlash tovarni ishlab chiqish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "q": "Bozorida nima uchun asosiy raqobatchini aniqlash kerak?",
+  "o": [
+   {
+    "t": "tovarni iste'mol xususiyatlarini oʻrganish uchun",
+    "c": false
+   },
+   {
+    "t": "kimdan uzishni bilish kerak",
+    "c": false
+   },
+   {
+    "t": "bozor holatini samarali tahlil qilish uchun",
+    "c": true
+   },
+   {
+    "t": "“narx lideri” strategiyasini amalga oshirish uchun",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "q": "Strategik marketingda asosiy raqobatchi qanday tarzda aniqlanadi?",
+  "o": [
+   {
+    "t": "tovarning iste'mol xossalari darajasi boʻladi",
+    "c": false
+   },
+   {
+    "t": "taklif hajmi boʻladi",
+    "c": false
+   },
+   {
+    "t": "bozor ulushi ulchashi boʻladi",
+    "c": true
+   },
+   {
+    "t": "sotish hajmi bilan taklif oʻrtasidagi nisbat boʻladi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "q": "Firmalarda marketing strategiyasini quyidagi holda oʻzgartirish kerak:",
+  "o": [
+   {
+    "t": "bozor holatini oʻzgarish bashoratiga bogʻliqligiga kura",
+    "c": true
+   },
+   {
+    "t": "tovarlarga talab kon'yunkturasini oʻzgarishi bilan bogʻliq holda",
+    "c": false
+   },
+   {
+    "t": "firmaning yangi sheriklari imkoniyatlarini qiziqishlarini hisobga olgan holda",
+    "c": false
+   },
+   {
+    "t": "agar aniq iste'molchilar buni talab etsa",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "q": "Marketing strategiyasida raqobatli bozorda bozor muvozanati mavjud boʻladimi?",
+  "o": [
+   {
+    "t": "asosan idealda, nazariy konstruksiya sifatida",
+    "c": false
+   },
+   {
+    "t": "mavjud boʻladi",
+    "c": true
+   },
+   {
+    "t": "xar doim xam emas",
+    "c": false
+   },
+   {
+    "t": "mavjud emas",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "q": "Rivojlangan mamlakatlarda bozorda investision tovarlar va xizmatlarni siljitishni bosh shakli oxirgi yillarda quyidagicha boʻldi:",
+  "o": [
+   {
+    "t": "telereklama",
+    "c": false
+   },
+   {
+    "t": "toʻgʻridan-toʻgʻri reklama",
+    "c": false
+   },
+   {
+    "t": "koʻrgazma va yarmarkalardagi reklama",
+    "c": true
+   },
+   {
+    "t": "“public relations” tizimi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "q": "Marketing byudjeti nima?",
+  "o": [
+   {
+    "t": "firmaning marketing faoliyatini amalga oshirishdagi xarajatlar, foyda va daromadlar mikdori",
+    "c": true
+   },
+   {
+    "t": "korxonaning ishlab chiqarish faoliyatidagi xarajatlar",
+    "c": false
+   },
+   {
+    "t": "korxonaning tovar sotish xarajatlari mikdori",
+    "c": false
+   },
+   {
+    "t": "ishlab chiqarish va sotish xarajatlari mikdori",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "q": "Marketing faoliyatini nazorat qilishning qanday turlarini bilasiz?",
+  "o": [
+   {
+    "t": "strategik nazorat",
+    "c": false
+   },
+   {
+    "t": "yillik rejani bajarilishini nazorat qilish, foydadorlikni nazorat qilish, strategik nazorat",
+    "c": true
+   },
+   {
+    "t": "foydadorlikni nazorat qilish, yillik rejaning bajarilishini nazorat qilish",
+    "c": false
+   },
+   {
+    "t": "yillik rejaning bajarilishini nazorat qilish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "q": "Tovarning raqobat qobiliyati deganda nimani tushunasiz?",
+  "o": [
+   {
+    "t": "sifatning jaxondagi eng yuqori darajasi",
+    "c": false
+   },
+   {
+    "t": "tovarning jaxon bozorida raqobat qilish qobiliyati",
+    "c": false
+   },
+   {
+    "t": "eng past tannarx",
+    "c": false
+   },
+   {
+    "t": "tovarni aniq bozorda vaqtning belgilangan davrida xuddi oʻxshashlari bilan raqobat qilish qobiliyati",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "q": "Motivasiya deganda nimani tushunasiz?",
+  "o": [
+   {
+    "t": "tegishli zarurat va ehtiyojni birlamchi qondirish uchun amalga oshiriladigan yoʻllar, uslublar",
+    "c": true
+   },
+   {
+    "t": "xodimlarni jonli mexnat faoliyatiga ragʻbatlantiruvchi vositalar",
+    "c": false
+   },
+   {
+    "t": "kishilar faoliyatini ruxiy yoʻllar bilan maqsadga muvofiq yoʻnaltirish",
+    "c": false
+   },
+   {
+    "t": "kishilarni xulq- atvorini oʻrganish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "q": "Iste'mol uchun moʻljallangan tovar bozori nimalardan tashkil topgan?",
+  "o": [
+   {
+    "t": "kelgusida sotish uchun tovarlarni egallagan kompaniya",
+    "c": false
+   },
+   {
+    "t": "shaxsiy foydalanish maqsadida tovarlarni egallovchi xaridorlar",
+    "c": false
+   },
+   {
+    "t": "sotish uchun tovarlarni egallovchi kishilar",
+    "c": false
+   },
+   {
+    "t": "iste'molga muljallangan tovar ishlab chikariuvchi firmalar",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "q": "Tovar siyosatini vazifasi -",
+  "o": [
+   {
+    "t": "tovarni hayotiylik siklini va ularni raqobatbardoshligini boshqarish",
+    "c": true
+   },
+   {
+    "t": "tovarni olishni xoxlovchi iste'molchilarni axtarish",
+    "c": false
+   },
+   {
+    "t": "imkon boricha koʻproq tovar ishlab chiqarish",
+    "c": false
+   },
+   {
+    "t": "reklama qilish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "q": "Marketingda ayirboshlash jarayonida kim ishtirok etadi?",
+  "o": [
+   {
+    "t": "Xaridor va sotuvchi",
+    "c": true
+   },
+   {
+    "t": "Odamlar va tashkilot",
+    "c": false
+   },
+   {
+    "t": "Yetkazib beruvchi va sotuvchi",
+    "c": false
+   },
+   {
+    "t": "Distribyutor va yetkazib beruvchi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "q": "PEST tahlili nimani anglatadi?",
+  "o": [
+   {
+    "t": "Siyosiy, iqtisodiy, ijtimoiy va texnologik",
+    "c": true
+   },
+   {
+    "t": "Siyosiy, iqtisodiy, tizimli va texnologik",
+    "c": false
+   },
+   {
+    "t": "Siyosiy, nafis, ijtimoiy va texnologik",
+    "c": false
+   },
+   {
+    "t": "Protsessual, iqtisodiy, ijtimoiy va texnologik",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "q": "SWOT tahlili nimani anglatadi?",
+  "o": [
+   {
+    "t": "Birdamlik, zaif tomonlar, imkoniyatlar va tahdidlar",
+    "c": false
+   },
+   {
+    "t": "Kuchlar, tashvishlar, imkoniyatlar va tahdidlar",
+    "c": false
+   },
+   {
+    "t": "Kuchli tomonlar, zaif tomonlar, imkoniyatlar va tahdidlar",
+    "c": true
+   },
+   {
+    "t": "Kuchli, zaif tomonlari, imkoniyatlari va taktikasi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "q": "SMART maqsadlari nimani anglatadi?",
+  "o": [
+   {
+    "t": "Maxsus, oʻlchanadigan, erishish mumkin, tegishli, vaqt bilan bog'liq",
+    "c": true
+   },
+   {
+    "t": "Ilmiy, oʻlchanadigan, erishish mumkin, tegishli, vaqt cheklangan",
+    "c": false
+   },
+   {
+    "t": "Maxsus, aralashtiriladigan, erishish mumkin, dolzarb, vaqt cheklangan",
+    "c": false
+   },
+   {
+    "t": "Maxsus, oʻlchanadigan, foydalanish mumkin boʻlgan tegishli, vaqt cheklangan",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "q": "Iste'molchilarning xatti-harakatlariga qanday omillar ta'sir qiladi?",
+  "o": [
+   {
+    "t": "Shaxsiy, ijtimoiy , madaniy",
+    "c": true
+   },
+   {
+    "t": "Madaniy, ijtimoiy, global",
+    "c": false
+   },
+   {
+    "t": "Global, ijtimoiy, mahalliy",
+    "c": false
+   },
+   {
+    "t": "Mahalliy, ijtimoiy, shaxsiy",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "q": "Maslou ehtiyojlari ierarxiyasiga nima kirmaydi?",
+  "o": [
+   {
+    "t": "Xavfsizlik",
+    "c": false
+   },
+   {
+    "t": "Ijtimoiy",
+    "c": false
+   },
+   {
+    "t": "Oʻqish",
+    "c": false
+   },
+   {
+    "t": "Farqsizlik",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "q": "Qaysi bosqich xaridor qaror qabul qilish jarayonining bir qismi emas?",
+  "o": [
+   {
+    "t": "Ehtiyojni anglash",
+    "c": false
+   },
+   {
+    "t": "Ma'lumot qidirish",
+    "c": false
+   },
+   {
+    "t": "Sotib olish qarori",
+    "c": false
+   },
+   {
+    "t": "Qidiruv reytingi",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "q": "Qaysi biri mahsulotning hayot aylanish bosqichlarini toʻg'ri belgilaydi?",
+  "o": [
+   {
+    "t": "Kirish, yetuklik, yuksalish va pasayish",
+    "c": false
+   },
+   {
+    "t": "Kirish, oʻsish, yetuklik va pasayish",
+    "c": true
+   },
+   {
+    "t": "Kirish, oʻsish, pasayish",
+    "c": false
+   },
+   {
+    "t": "Kirish, etuklik, pasayish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "q": "Tarqatishda qanday kanal intensivligi turi emas?",
+  "o": [
+   {
+    "t": "Intensiv",
+    "c": false
+   },
+   {
+    "t": "Keng",
+    "c": false
+   },
+   {
+    "t": "Eksklyuziv",
+    "c": false
+   },
+   {
+    "t": "Ichki",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "q": "Yakuniy iste'molchi uchun toʻg'ridan-toʻg'ri reklama strategiyasining nomi nima?",
+  "o": [
+   {
+    "t": "Pull (Tortishish)",
+    "c": true
+   },
+   {
+    "t": "Push (Itarish)",
+    "c": false
+   },
+   {
+    "t": "Kuch",
+    "c": false
+   },
+   {
+    "t": "Ishontirish",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "q": "Muloqot (kommunikativ jarayon) nazariyasiga nima emas?",
+  "o": [
+   {
+    "t": "Kodlash",
+    "c": false
+   },
+   {
+    "t": "Shifrni ochish",
+    "c": false
+   },
+   {
+    "t": "Yuboruvchi",
+    "c": false
+   },
+   {
+    "t": "hamdardlik",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "q": "Qaysi biri marketing rejasining bir qismi emas?",
+  "o": [
+   {
+    "t": "menejer xulosa",
+    "c": false
+   },
+   {
+    "t": "Marketing strategiyasi",
+    "c": false
+   },
+   {
+    "t": "Bozorning joriy holatini tahlil qilish",
+    "c": false
+   },
+   {
+    "t": "Marketing dunyosini tushuntirish",
+    "c": true
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "q": "Agar mijoz qaror qabul qilishdan oldin ikki yoki uchta mahsulotni solishtirsa, u qaror qabul qilish ……. jarayonida.",
+  "o": [
+   {
+    "t": "Ehtiyojlardan xabardorlik",
+    "c": false
+   },
+   {
+    "t": "Variantlarni baholash",
+    "c": true
+   },
+   {
+    "t": "Ma'lumot qidirish",
+    "c": false
+   },
+   {
+    "t": "Sotib olgandan keyin qaror",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "q": "Brend xabardorligi nima?",
+  "o": [
+   {
+    "t": "Brend xabardorligini maksimal darajada oshirish",
+    "c": true
+   },
+   {
+    "t": "Brendni boshqacha qilish",
+    "c": false
+   },
+   {
+    "t": "Yangi brend yaratish",
+    "c": false
+   },
+   {
+    "t": "Boshqalar bilan hamkorlik qilish brend",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 182,
+  "q": "Mahsulotning hayot aylanishini amalga oshirish bosqichida kompaniya eng koʻp nima qilishi kerak?",
+  "o": [
+   {
+    "t": "Reklama",
+    "c": true
+   },
+   {
+    "t": "mahsulot prototipi",
+    "c": false
+   },
+   {
+    "t": "Chegirmalarni taqdim etish",
+    "c": false
+   },
+   {
+    "t": "Biz mijozlarning fikr-mulohazalarini tinglaymiz",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "q": "Agar mahsulot kafolat va yetkazib berish xizmatlariga ega boʻlsa, bu shuni anglatadiki, bu ....",
+  "o": [
+   {
+    "t": "Asosiy mahsulot",
+    "c": false
+   },
+   {
+    "t": "Mahsulot haqiqiy ishlashda",
+    "c": false
+   },
+   {
+    "t": "Toʻldirilgan mahsulot",
+    "c": true
+   },
+   {
+    "t": "Istalgan mahsulot",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "q": "Agar mijoz qaror qabul qilishdan oldin ikki yoki uchta mahsulotni solishtirsa, u qaror qabul qilish jarayonida qayerda?",
+  "o": [
+   {
+    "t": "Ehtiyojlardan xabardorlik",
+    "c": false
+   },
+   {
+    "t": "Variantlarni baholash",
+    "c": true
+   },
+   {
+    "t": "Ma'lumot qidirish",
+    "c": false
+   },
+   {
+    "t": "Sotib olgandan keyin qaror",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "q": "Global marketing strategiyasi nima?",
+  "o": [
+   {
+    "t": "tor tovar spesializasiyasi",
+    "c": false
+   },
+   {
+    "t": "segmentasiya, internasionalizasiya, diversifikasiya",
+    "c": true
+   },
+   {
+    "t": "«qaymogʻini olish»",
+    "c": false
+   },
+   {
+    "t": "konsentrasiya",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "q": "Marketing dasturini mahsulot boʻyicha tuzilishga qanday marketing faoliyati turini kiritasiz?",
+  "o": [
+   {
+    "t": "potenwial xaridorlarni soʻrov qilish",
+    "c": false
+   },
+   {
+    "t": "bozor eksperimenti",
+    "c": false
+   },
+   {
+    "t": "bozor rivojlanishini bashorat qilish, reklama kompaniyasini ishlab chiqish, narx strategiyasini tanlash, mahsulotni sotish usullari",
+    "c": true
+   },
+   {
+    "t": "mahsulotni sotish usullari",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "q": "Xorijiy bozorga chiqish strategiyasiga nimalar kiradi?",
+  "o": [
+   {
+    "t": "toʻgʻridan- toʻgʻri eksport",
+    "c": true
+   },
+   {
+    "t": "optimal bozor segmentini qidirish",
+    "c": false
+   },
+   {
+    "t": "toʻgʻridan- toʻgʻri eksport, korxonani investisiyalash, lisenziyalash",
+    "c": false
+   },
+   {
+    "t": "tovarni differensiyasi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 188,
+  "q": "Iste’molchilarga xizmat ko’rsatishda qanday marketing tadqiqotlardan foydalaniladi?",
+  "o": [
+   {
+    "t": "kabinet tadqiqotlari",
+    "c": true
+   },
+   {
+    "t": "dala tadqiqotlari",
+    "c": false
+   },
+   {
+    "t": "kabinetsiz tadqiqotlari",
+    "c": false
+   },
+   {
+    "t": "tadqiqotlardan foydalanilmaydi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 189,
+  "q": "Servisni amalga oshirish nima bilan bogʻliq?",
+  "o": [
+   {
+    "t": "tovarga biriktirilishi bilan",
+    "c": false
+   },
+   {
+    "t": "tovarni yuqori narxi bilan",
+    "c": false
+   },
+   {
+    "t": "sotuvchi ragʻbatlantirish bilan",
+    "c": true
+   },
+   {
+    "t": "soliq siyosati",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 190,
+  "q": "Globall bozor nima?",
+  "o": [
+   {
+    "t": "Xalqaro mavjud va potensial xaridorlar yigʻindisidir",
+    "c": true
+   },
+   {
+    "t": "U Xalqaro sotuvchilar ishtirok etadagan joydir.",
+    "c": false
+   },
+   {
+    "t": "U xaridorlar va raqobatchilar yigʻiladigan joy",
+    "c": false
+   },
+   {
+    "t": "U tovarlarni joylashtiradigan joydir",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 191,
+  "q": "Amaliyotda bozorning qanday turlari mavjud?",
+  "o": [
+   {
+    "t": "Sotuvchi bozori.",
+    "c": false
+   },
+   {
+    "t": "Xaridor bozori",
+    "c": false
+   },
+   {
+    "t": "Jaxon, regional, milliy, maxalliy, ayrim tovarlar, xizmatlar bozori",
+    "c": true
+   },
+   {
+    "t": "Sotuvchi va iste'molchi bozori",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "q": "Bozorda kim \"shohdir\"?",
+  "o": [
+   {
+    "t": "Raqobatchi.",
+    "c": false
+   },
+   {
+    "t": "Ishlab chiqaruvchi",
+    "c": false
+   },
+   {
+    "t": "Xaridor.",
+    "c": true
+   },
+   {
+    "t": "Raqobatchi va iste'molchi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 193,
+  "q": "Marketingning asosiy «gʻoyasi» nima?",
+  "o": [
+   {
+    "t": "U kishilar ongidagi hayotga qoʻllab boʻlmaydigan xayoldir",
+    "c": false
+   },
+   {
+    "t": "U kishilar miyyasida vujudga kelib hayotda amalga oshiriladigan yangi narsalar obrazidir.",
+    "c": true
+   },
+   {
+    "t": "U kishilar miyasidagi eski, bor narsalar obrazidir”",
+    "c": false
+   },
+   {
+    "t": "U kishilar miyasidagi abstrakt xayoldir",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 194,
+  "q": "Tаdbirkоrlik fаоliyatining оb’еkti nimа?",
+  "o": [
+   {
+    "t": "tоvаr, mahsulot, хizmаt",
+    "c": true
+   },
+   {
+    "t": "shеrik, tаdbirkоr, istе’mоlchi",
+    "c": false
+   },
+   {
+    "t": "dаvlаt",
+    "c": false
+   },
+   {
+    "t": "dаvlаt, tаdbirkоr",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "q": "Tоvаrning hаyotiylik tsikllаrdаn tаshkil tоpgаn bosqichlаrini bеlgilаng.",
+  "o": [
+   {
+    "t": "tоvаrni bоzоrgа kiritish bosqichi, pаsаyish bosqichi, o’sish bosqichi, yеtuklik bosqichi",
+    "c": true
+   },
+   {
+    "t": "tоvаrni bоzоrgа kiritish bosqichi, pаsаyish bosqichi",
+    "c": false
+   },
+   {
+    "t": "o’sish bosqichi, yеtuklik bosqichi",
+    "c": false
+   },
+   {
+    "t": "tоvаrning kоmmеrtsiаlizаtsiya bosqichi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "q": "Mahsulot sifаtigа bаhоni kim bеrаdi?",
+  "o": [
+   {
+    "t": "ekspеrtlаr",
+    "c": true
+   },
+   {
+    "t": "rеklаmа bеruvchi",
+    "c": false
+   },
+   {
+    "t": "istе’mоlchi",
+    "c": false
+   },
+   {
+    "t": "istе’mоlchi, rеklаmа bеruvchi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "q": "Оmmаviy rеklаmа nimаgа mo’ljаllаngаn?",
+  "o": [
+   {
+    "t": "tоvаrning bоzоrdа yurishigа, sоtish хаjmini kеngаytirish",
+    "c": true
+   },
+   {
+    "t": "istе’mоlchining mahsulot bilаn tаnishib chiqishigа",
+    "c": false
+   },
+   {
+    "t": "rаqоbаtbаrdоshlikning ko’tаrish uchun",
+    "c": false
+   },
+   {
+    "t": "mahsulotni sоtish uchun",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 198,
+  "q": "Korxonalarda ishlаb chiqarish tusunchasi –",
+  "o": [
+   {
+    "t": "ishlаb chiqarish sаmаrаdоrligining ko’rsаtkichi, fоydаlаnilgаn rеsurslаrning mahsulot birligidа ifоdаlаydigаn jarayon",
+    "c": true
+   },
+   {
+    "t": "хаqiqiy ishning хаqiqiy ishchilаr tоmоnidаn bоshqаrilishi",
+    "c": false
+   },
+   {
+    "t": "sаvdоning kаttа хаjmi",
+    "c": false
+   },
+   {
+    "t": "rаqоbаt shаrоitidа tаshkilоt yashаb qоlishi vа muvаffаqqiyat qоzоnishi uchun muhim bo’lgаn оmil",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "q": "Mahsulotlarni yaratish tехnоlоgiyasi – bu:",
+  "o": [
+   {
+    "t": "хоm-аshyo, mаtеriаllаr vа ахbоrоtni qаytа ishlаsh usullаri yigindisi",
+    "c": true
+   },
+   {
+    "t": "tехnikа, аsоsiy ishlаb chiqarish vоsitаlаri yigindisi",
+    "c": false
+   },
+   {
+    "t": "sifаtli vа аrzоn tаyyor mahsulotlаr ishlаb chiqarish",
+    "c": false
+   },
+   {
+    "t": "qo’llаnilаdigаn mеhnаt prеdmеtlаri yigindisi",
+    "c": false
+   }
+  ]
+ },
+ {
+  "id": 200,
+  "q": "Tоvаrni bоzоrdа qаndаy jоylаshtirish turi muvаffаqiyat kеltirаdi?",
+  "o": [
+   {
+    "t": "Tоvаrni аktiv jоylаshtirish turi",
+    "c": true
+   },
+   {
+    "t": "Tоvаrni pаssiv jоylаshtirish turi",
+    "c": false
+   },
+   {
+    "t": "Tоvаrni jоylаshtirish",
+    "c": false
+   },
+   {
+    "t": "Tоvаrlаrni o’z хоlichа jоylаshtirish turi",
+    "c": false
+   }
+  ]
+ }
+]

@@ -1,181 +1,317 @@
-import React, { useState } from 'react';
+import { useMemo, useState } from 'react';
+// eslint-disable-next-line no-unused-vars -- motion.div JSX ichida ishlatiladi
 import { motion, AnimatePresence } from 'framer-motion';
-import { Play, CheckCircle2, XCircle, RotateCcw } from 'lucide-react';
-import { questions } from './data';
+import {
+  Play, CheckCircle2, XCircle, RotateCcw, Search, BookOpen,
+  ClipboardCheck, ArrowRight, Trophy, X,
+} from 'lucide-react';
+import questions from './questions.json';
 import './index.css';
 
-const getRandomQuestions = (allQs, count) => {
-  const shuffled = [...allQs].sort(() => 0.5 - Math.random());
-  return shuffled.slice(0, count);
+const TEST_SIZE = 20;
+const SUBJECT = "Iste'molchilar xulq-atvori";
+const HISTORY_KEY = 'test-history-v1';
+const LETTERS = 'ABCDEF';
+
+// Hujjatda lotin harflari orasida kirill "о", "а", "е" kabilar uchraydi,
+// apostrof ham har xil. Qidiruv uchun hammasini bir xil ko'rinishga keltiramiz.
+// Har bir belgi bitta belgiga almashadi, shuning uchun indekslar originalga mos qoladi.
+const CYR = { 'а': 'a', 'в': 'b', 'е': 'e', 'к': 'k', 'м': 'm', 'н': 'h', 'о': 'o', 'р': 'p', 'с': 'c', 'т': 't', 'у': 'y', 'х': 'x', 'і': 'i' };
+const squash = (s) => s.replace(/\s+/g, ' ');
+const norm = (s) =>
+  squash(s).toLowerCase()
+    .replace(/[авекмнорстухі]/g, (ch) => CYR[ch])
+    .replace(/[‘’ʻʼ`´]/g, "'");
+
+function Highlight({ text, query }) {
+  const q = norm(query.trim());
+  if (!q) return text;
+  const src = squash(text);
+  const hay = norm(src);
+  const out = [];
+  let from = 0;
+  for (let i = hay.indexOf(q); i !== -1; i = hay.indexOf(q, i + q.length)) {
+    if (i > from) out.push(src.slice(from, i));
+    out.push(<mark key={i}>{src.slice(i, i + q.length)}</mark>);
+    from = i + q.length;
+  }
+  out.push(src.slice(from));
+  return out;
+}
+
+const shuffle = (arr) => {
+  const a = [...arr];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
 };
 
-function App() {
-  const [gameState, setGameState] = useState('start'); // 'start' | 'playing' | 'results'
-  const [currentTestQuestions, setCurrentTestQuestions] = useState([]);
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [score, setScore] = useState(0);
-  const [selectedOptionIndex, setSelectedOptionIndex] = useState(null);
+const grade = (pct) =>
+  pct >= 86 ? { mark: 5, label: "A'lo", color: 'var(--success)' }
+    : pct >= 71 ? { mark: 4, label: 'Yaxshi', color: 'var(--good)' }
+      : pct >= 56 ? { mark: 3, label: 'Qoniqarli', color: 'var(--warning)' }
+        : { mark: 2, label: 'Qoniqarsiz', color: 'var(--error)' };
 
-  const startTest = () => {
-    setCurrentTestQuestions(getRandomQuestions(questions, 10));
-    setGameState('playing');
-    setCurrentIndex(0);
-    setScore(0);
-    setSelectedOptionIndex(null);
+const loadHistory = () => {
+  try { return JSON.parse(localStorage.getItem(HISTORY_KEY)) || []; } catch { return []; }
+};
+
+const isRight = (a) => a.options[a.picked].c;
+
+/* ---------------------------- 1-menyu: Test ---------------------------- */
+
+function TestMode() {
+  const [state, setState] = useState('start'); // start | playing | results
+  const [items, setItems] = useState([]);
+  const [index, setIndex] = useState(0);
+  const [picked, setPicked] = useState(null);
+  const [answers, setAnswers] = useState([]); // {q, options, picked}
+  const [history, setHistory] = useState(loadHistory);
+
+  const start = () => {
+    // Savollar ham, variantlar ham har safar aralashtiriladi
+    setItems(shuffle(questions).slice(0, TEST_SIZE).map((q) => ({ ...q, o: shuffle(q.o) })));
+    setIndex(0);
+    setPicked(null);
+    setAnswers([]);
+    setState('playing');
   };
 
-  const handleOptionClick = (idx, isCorrect) => {
-    if (selectedOptionIndex !== null) return; // Prevent double click
-    
-    setSelectedOptionIndex(idx);
-    
-    if (isCorrect) {
-      setScore(s => s + 1);
+  const score = answers.filter(isRight).length;
+
+  const next = (all = answers) => {
+    if (index + 1 < items.length) {
+      setIndex(index + 1);
+      setPicked(null);
+      return;
     }
-
-    // Move to next question after delay
-    setTimeout(() => {
-      if (currentIndex + 1 < currentTestQuestions.length) {
-        setCurrentIndex(c => c + 1);
-        setSelectedOptionIndex(null);
-      } else {
-        setGameState('results');
-      }
-    }, 1200); // giving slightly more time to see the answer
+    const entry = { score: all.filter(isRight).length, total: items.length, date: new Date().toISOString() };
+    const h = [entry, ...history].slice(0, 50);
+    setHistory(h);
+    localStorage.setItem(HISTORY_KEY, JSON.stringify(h));
+    setState('results');
   };
 
-  return (
-    <div className="app-container">
-      <motion.div
-        initial={{ opacity: 0, y: -20 }}
-        animate={{ opacity: 1, y: 0 }}
-        className="header"
-      >
-        <h1>Bolalar Adabiyoti</h1>
-        <p>4-kurs sirtqi talabalari uchun maxsus test sinovi</p>
+  const choose = (i) => {
+    if (picked !== null) return;
+    const cur = items[index];
+    const all = [...answers, { q: cur.q, options: cur.o, picked: i }];
+    setPicked(i);
+    setAnswers(all);
+    // To'g'ri bo'lsa o'zi keyingisiga o'tadi; xato bo'lsa to'g'ri javobni ko'rib, "Keyingi" bosiladi
+    if (cur.o[i].c) setTimeout(() => next(all), 900);
+  };
+
+  const best = history.reduce((m, h) => Math.max(m, h.score), 0);
+
+  if (state === 'start') {
+    return (
+      <motion.div className="card center" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+        <ClipboardCheck size={48} className="accent" />
+        <h2>Test ishlash</h2>
+        <p className="muted">
+          {questions.length} ta savol ichidan tasodifiy <b>{TEST_SIZE} ta</b> savol beriladi.
+          Javob belgilanganda to'g'ri yoki xato ekani darhol ko'rsatiladi.
+        </p>
+        <button className="btn primary big" onClick={start}><Play size={22} /> Testni boshlash</button>
+        {history.length > 0 && <Rating history={history} best={best} />}
       </motion.div>
+    );
+  }
 
-      <AnimatePresence mode="wait">
-        {gameState === 'start' && (
-          <motion.div
-            key="start"
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.9 }}
-            transition={{ duration: 0.3 }}
-            style={{ display: 'flex', justifyContent: 'center', marginTop: '4rem' }}
-          >
-            <button
-              className="tab-btn active hover-glow"
-              style={{ fontSize: '1.2rem', padding: '1rem 2.5rem', gap: '0.75rem', borderRadius: '1.5rem' }}
-              onClick={startTest}
-            >
-              <Play size={24} />
-              Testni Boshlash
-            </button>
-          </motion.div>
-        )}
+  if (state === 'results') {
+    const pct = Math.round((score / items.length) * 100);
+    const g = grade(pct);
+    const wrong = answers.filter((a) => !isRight(a));
+    return (
+      <motion.div initial={{ opacity: 0, scale: 0.96 }} animate={{ opacity: 1, scale: 1 }}>
+        <div className="card center">
+          <Trophy size={44} style={{ color: g.color }} />
+          <h2>Natija</h2>
+          <div className="score" style={{ color: g.color }}>
+            {score}<span>/ {items.length}</span>
+          </div>
+          <div className="grade" style={{ background: g.color }}>{pct}% · Baho: {g.mark} ({g.label})</div>
+          <div className="stats">
+            <span className="ok"><CheckCircle2 size={18} /> To'g'ri: {score}</span>
+            <span className="bad"><XCircle size={18} /> Xato: {wrong.length}</span>
+          </div>
+          <button className="btn primary big" onClick={start}><RotateCcw size={20} /> Qayta boshlash</button>
+          <Rating history={history} best={best} />
+        </div>
 
-        {gameState === 'playing' && currentTestQuestions.length > 0 && (
-          <motion.div
-            key={`question-${currentIndex}`}
-            initial={{ opacity: 0, x: 20 }}
-            animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: -20 }}
-            transition={{ duration: 0.3 }}
-            className="question-card"
-          >
-            <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '1rem', color: 'var(--text-muted)', fontWeight: 500 }}>
-              <span>Savol {currentIndex + 1} / {currentTestQuestions.length}</span>
-              <span>Umumiy baza: {questions.length}</span>
-            </div>
-            
-            <div className="question-header" style={{ cursor: 'default', marginBottom: '2rem' }}>
-              <div className="question-number">{currentIndex + 1}</div>
-              <div className="question-text" style={{ fontSize: '1.25rem' }}>
-                {currentTestQuestions[currentIndex].question}
+        {wrong.length > 0 && (
+          <div className="card">
+            <h3>Xato qilingan savollar</h3>
+            {wrong.map((a, k) => (
+              <div key={k} className="review">
+                <div className="review-q">{a.q}</div>
+                <div className="pill bad"><XCircle size={16} /> Sizning javobingiz: {a.options[a.picked].t}</div>
+                <div className="pill ok"><CheckCircle2 size={16} /> To'g'ri javob: {a.options.find((o) => o.c).t}</div>
               </div>
-            </div>
+            ))}
+          </div>
+        )}
+      </motion.div>
+    );
+  }
 
-            <div className="options-container">
-              {currentTestQuestions[currentIndex].options.map((option, idx) => {
-                let statusClass = '';
-                if (selectedOptionIndex !== null) {
-                  // After an option is selected, reveal the correct one
-                  if (option.isCorrect) statusClass = 'correct';
-                  else if (idx === selectedOptionIndex && !option.isCorrect) statusClass = 'incorrect';
-                }
+  const cur = items[index];
+  return (
+    <AnimatePresence mode="wait">
+      <motion.div
+        key={index}
+        className="card"
+        initial={{ opacity: 0, x: 24 }}
+        animate={{ opacity: 1, x: 0 }}
+        exit={{ opacity: 0, x: -24 }}
+        transition={{ duration: 0.25 }}
+      >
+        <div className="topline">
+          <span>Savol {index + 1} / {items.length}</span>
+          <span><span className="ok">✓ {score}</span> · <span className="bad">✗ {answers.length - score}</span></span>
+        </div>
+        <div className="progress"><div style={{ width: `${(answers.length / items.length) * 100}%` }} /></div>
 
-                return (
-                  <motion.div
-                    key={idx}
-                    whileHover={selectedOptionIndex === null ? { scale: 1.01, backgroundColor: 'rgba(79, 70, 229, 0.05)' } : {}}
-                    whileTap={selectedOptionIndex === null ? { scale: 0.99 } : {}}
-                    onClick={() => handleOptionClick(idx, option.isCorrect)}
-                    className={`option-item ${statusClass}`}
-                    style={{ 
-                      cursor: selectedOptionIndex === null ? 'pointer' : 'default',
-                      opacity: (selectedOptionIndex !== null && idx !== selectedOptionIndex && !option.isCorrect) ? 0.5 : 1,
-                      borderWidth: '2px'
-                    }}
-                  >
-                    <div style={{ flexGrow: 1, display: 'flex', alignItems: 'flex-start', gap: '1rem' }}>
-                       <span style={{ fontWeight: 'bold', color: 'var(--primary)', marginTop: '2px' }}>
-                          {String.fromCharCode(65 + idx)})
-                       </span>
-                       <span className="option-text" style={{ color: statusClass === 'correct' ? '#0f172a' : 'inherit', fontSize: '1.05rem' }}>
-                          {option.text}
-                       </span>
-                    </div>
-                    
-                    {statusClass === 'correct' && <CheckCircle2 size={24} className="option-icon correct-icon" />}
-                    {statusClass === 'incorrect' && <XCircle size={24} className="option-icon incorrect-icon" />}
-                  </motion.div>
-                );
-              })}
-            </div>
+        <h3 className="qtext">{cur.q}</h3>
+
+        <div className="options">
+          {cur.o.map((o, i) => {
+            let cls = '';
+            if (picked !== null) cls = o.c ? 'correct' : i === picked ? 'wrong' : 'dim';
+            return (
+              <button key={i} className={`option ${cls}`} onClick={() => choose(i)} disabled={picked !== null}>
+                <span className="letter">{LETTERS[i]}</span>
+                <span className="otext">{o.t}</span>
+                {cls === 'correct' && <CheckCircle2 size={22} />}
+                {cls === 'wrong' && <XCircle size={22} />}
+              </button>
+            );
+          })}
+        </div>
+
+        {picked !== null && (
+          <motion.div className={`feedback ${cur.o[picked].c ? 'ok' : 'bad'}`} initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+            {cur.o[picked].c
+              ? <span><CheckCircle2 size={20} /> To'g'ri!</span>
+              : <span><XCircle size={20} /> Xato. To'g'ri javob yashil rangda.</span>}
+            {!cur.o[picked].c && (
+              <button className="btn primary" onClick={() => next()}>
+                {index + 1 < items.length ? 'Keyingi' : "Natijani ko'rish"} <ArrowRight size={18} />
+              </button>
+            )}
           </motion.div>
         )}
+      </motion.div>
+    </AnimatePresence>
+  );
+}
 
-        {gameState === 'results' && (
-          <motion.div
-            key="results"
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            exit={{ opacity: 0, scale: 0.9 }}
-            transition={{ duration: 0.4 }}
-            className="question-card"
-            style={{ textAlign: 'center', padding: '4rem 2rem' }}
-          >
-            <h2 style={{ fontSize: '2.5rem', marginBottom: '1rem', color: 'var(--text-main)' }}>Test Natijalari</h2>
-            
-            <div style={{ 
-              fontSize: '5rem', 
-              fontWeight: '800', 
-              color: score >= 8 ? 'var(--success)' : score >= 5 ? '#eab308' : 'var(--error)', 
-              marginBottom: '1rem',
-              textShadow: '0 4px 15px rgba(0,0,0,0.1)'
-            }}>
-              {score} <span style={{fontSize: '2.5rem', color: 'var(--text-muted)'}}>/ 10</span>
-            </div>
-            
-            <p style={{ color: 'var(--text-muted)', fontSize: '1.3rem', marginBottom: '3.5rem', fontWeight: 500 }}>
-              {score >= 8 ? 'A\'lo natija! Barkamolsiz 👏' : score >= 5 ? 'Yaxshi! Kattaroq natija kutgan edik 👍' : 'Yomon emas, lekin yanada ko\'proq harakat qilish kerak 📚'}
-            </p>
-
-            <button
-              className="tab-btn active hover-glow"
-              style={{ fontSize: '1.2rem', padding: '1rem 2.5rem', gap: '0.75rem', borderRadius: '1.5rem', margin: '0 auto' }}
-              onClick={startTest}
-            >
-              <RotateCcw size={22} />
-              Qaytadan Boshlash
-            </button>
-          </motion.div>
-        )}
-      </AnimatePresence>
+function Rating({ history, best }) {
+  const top = [...history].sort((a, b) => b.score - a.score || b.date.localeCompare(a.date)).slice(0, 5);
+  return (
+    <div className="rating">
+      <div className="rating-head">
+        <span><Trophy size={16} /> Reyting (top 5)</span>
+        <span className="muted">Eng yaxshi: <b>{best} / {TEST_SIZE}</b> · Urinishlar: {history.length}</span>
+      </div>
+      {top.map((h, i) => {
+        const pct = (h.score / h.total) * 100;
+        return (
+          <div key={h.date} className="rating-row">
+            <span className="place">{i + 1}</span>
+            <span className="bar"><span style={{ width: `${pct}%`, background: grade(pct).color }} /></span>
+            <b>{h.score}/{h.total}</b>
+            <span className="muted small">
+              {new Date(h.date).toLocaleString('ru-RU', { day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })}
+            </span>
+          </div>
+        );
+      })}
     </div>
   );
 }
 
-export default App;
+/* ---------------------- 2-menyu: Barcha savollar ---------------------- */
+
+const INDEX = questions.map((q) => ({ ...q, hay: norm([q.q, ...q.o.map((o) => o.t)].join(' ')) }));
+
+function AllQuestions() {
+  const [query, setQuery] = useState('');
+  const [onlyCorrect, setOnlyCorrect] = useState(false);
+
+  const list = useMemo(() => {
+    const q = norm(query.trim());
+    return q ? INDEX.filter((x) => x.hay.includes(q) || String(x.id) === q) : INDEX;
+  }, [query]);
+
+  return (
+    <div>
+      <div className="searchbar">
+        <Search size={20} />
+        <input
+          placeholder="Savol yoki javob bo'yicha qidirish..."
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+        />
+        {query && <button className="icon" onClick={() => setQuery('')} aria-label="Tozalash"><X size={18} /></button>}
+      </div>
+      <div className="toolbar">
+        <span className="muted">Topildi: <b>{list.length}</b> / {questions.length}</span>
+        <label className="toggle">
+          <input type="checkbox" checked={onlyCorrect} onChange={(e) => setOnlyCorrect(e.target.checked)} />
+          Faqat to'g'ri javoblar
+        </label>
+      </div>
+
+      {list.length === 0 && <div className="card center muted">Hech narsa topilmadi</div>}
+
+      {list.map((q) => (
+        <div key={q.id} className="card qcard">
+          <div className="qhead">
+            <span className="num">{q.id}</span>
+            <span className="qtext"><Highlight text={q.q} query={query} /></span>
+          </div>
+          <div className="answers">
+            {q.o.map((o, i) => (onlyCorrect && !o.c ? null : (
+              <div key={i} className={`answer ${o.c ? 'correct' : ''}`}>
+                <span className="letter">{LETTERS[i]}</span>
+                <span className="otext"><Highlight text={o.t} query={query} /></span>
+                {o.c && <CheckCircle2 size={20} />}
+              </div>
+            )))}
+          </div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+/* -------------------------------- App -------------------------------- */
+
+export default function App() {
+  const [tab, setTab] = useState('test');
+  return (
+    <div className="app">
+      <header className="header">
+        <h1>{SUBJECT}</h1>
+        <p>TDAU · "Agroiqtisodiyot" kafedrasi · {questions.length} ta test savoli</p>
+      </header>
+
+      <nav className="tabs">
+        <button className={`tab ${tab === 'test' ? 'active' : ''}`} onClick={() => setTab('test')}>
+          <ClipboardCheck size={20} /> Test ishlash
+        </button>
+        <button className={`tab ${tab === 'all' ? 'active' : ''}`} onClick={() => setTab('all')}>
+          <BookOpen size={20} /> Barcha savollar
+        </button>
+      </nav>
+
+      {/* Menyu almashganda test holati yo'qolmasligi uchun ikkalasi ham saqlanadi, faqat yashiriladi */}
+      <div hidden={tab !== 'test'}><TestMode /></div>
+      <div hidden={tab !== 'all'}><AllQuestions /></div>
+    </div>
+  );
+}
