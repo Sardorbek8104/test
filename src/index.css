@@ -201,3 +201,6 @@ mark { background: #fde047; color: inherit; border-radius: 3px; padding: 0 1px; 
   .rating-row { grid-template-columns: 1.6rem 1fr 3rem; }
   .rating-row .small { display: none; }
 }
+
+.toggles { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; }
+.toggles .toggle:first-child input { accent-color: var(--primary); }

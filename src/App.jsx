@@ -236,23 +236,30 @@ function Rating({ history, best }) {
 
 /* ---------------------- 2-menyu: Barcha savollar ---------------------- */
 
-const INDEX = questions.map((q) => ({ ...q, hay: norm([q.q, ...q.o.map((o) => o.t)].join(' ')) }));
+const INDEX = questions.map((q) => ({
+  ...q,
+  qhay: norm(q.q),
+  hay: norm([q.q, ...q.o.map((o) => o.t)].join(' ')),
+}));
 
 function AllQuestions() {
   const [query, setQuery] = useState('');
   const [onlyCorrect, setOnlyCorrect] = useState(false);
+  const [onlyQuestions, setOnlyQuestions] = useState(false);
 
   const list = useMemo(() => {
     const q = norm(query.trim());
-    return q ? INDEX.filter((x) => x.hay.includes(q) || String(x.id) === q) : INDEX;
-  }, [query]);
+    if (!q) return INDEX;
+    // "Faqat savollar orasidan" belgilansa, javob variantlari qidiruvga kirmaydi
+    return INDEX.filter((x) => (onlyQuestions ? x.qhay : x.hay).includes(q) || String(x.id) === q);
+  }, [query, onlyQuestions]);
 
   return (
     <div>
       <div className="searchbar">
         <Search size={20} />
         <input
-          placeholder="Savol yoki javob bo'yicha qidirish..."
+          placeholder={onlyQuestions ? "Faqat savollar orasidan qidirish..." : "Savol yoki javob bo'yicha qidirish..."}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
@@ -260,10 +267,16 @@ function AllQuestions() {
       </div>
       <div className="toolbar">
         <span className="muted">Topildi: <b>{list.length}</b> / {questions.length}</span>
-        <label className="toggle">
-          <input type="checkbox" checked={onlyCorrect} onChange={(e) => setOnlyCorrect(e.target.checked)} />
-          Faqat to'g'ri javoblar
-        </label>
+        <div className="toggles">
+          <label className="toggle">
+            <input type="checkbox" checked={onlyQuestions} onChange={(e) => setOnlyQuestions(e.target.checked)} />
+            Faqat savollar orasidan
+          </label>
+          <label className="toggle">
+            <input type="checkbox" checked={onlyCorrect} onChange={(e) => setOnlyCorrect(e.target.checked)} />
+            Faqat to'g'ri javoblar
+          </label>
+        </div>
       </div>
 
       {list.length === 0 && <div className="card center muted">Hech narsa topilmadi</div>}
@@ -278,7 +291,7 @@ function AllQuestions() {
             {q.o.map((o, i) => (onlyCorrect && !o.c ? null : (
               <div key={i} className={`answer ${o.c ? 'correct' : ''}`}>
                 <span className="letter">{LETTERS[i]}</span>
-                <span className="otext"><Highlight text={o.t} query={query} /></span>
+                <span className="otext"><Highlight text={o.t} query={onlyQuestions ? '' : query} /></span>
                 {o.c && <CheckCircle2 size={20} />}
               </div>
             )))}
