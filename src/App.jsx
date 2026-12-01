@@ -3,13 +3,14 @@ import { useMemo, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   Play, CheckCircle2, XCircle, RotateCcw, Search, BookOpen,
-  ClipboardCheck, ArrowRight, Trophy, X,
+  ClipboardCheck, ArrowRight, Trophy, X, GraduationCap, ChevronLeft,
 } from 'lucide-react';
-import questions from './questions.json';
+import questionsBySubject from './questions.json';
 import './index.css';
 
 const TEST_SIZE = 20;
-const SUBJECT = "Iste'molchilar xulq-atvori";
+const SUBJECTS = Object.keys(questionsBySubject);
+const SUBJECT_KEY = 'test-subject-v1';
 const HISTORY_KEY = 'test-history-v1';
 const LETTERS = 'ABCDEF';
 
@@ -54,21 +55,22 @@ const grade = (pct) =>
       : pct >= 56 ? { mark: 3, label: 'Qoniqarli', color: 'var(--warning)' }
         : { mark: 2, label: 'Qoniqarsiz', color: 'var(--error)' };
 
-const loadHistory = () => {
-  try { return JSON.parse(localStorage.getItem(HISTORY_KEY)) || []; } catch { return []; }
+const loadHistory = (key) => {
+  try { return JSON.parse(localStorage.getItem(key)) || []; } catch { return []; }
 };
 
 const isRight = (a) => a.options[a.picked].c;
 
 /* ---------------------------- 1-menyu: Test ---------------------------- */
 
-function TestMode() {
+function TestMode({ questions, subject }) {
+  const historyKey = `${HISTORY_KEY}:${subject}`;
   const [state, setState] = useState('start'); // start | playing | results
   const [items, setItems] = useState([]);
   const [index, setIndex] = useState(0);
   const [picked, setPicked] = useState(null);
   const [answers, setAnswers] = useState([]); // {q, options, picked}
-  const [history, setHistory] = useState(loadHistory);
+  const [history, setHistory] = useState(() => loadHistory(historyKey));
 
   const start = () => {
     // Savollar ham, variantlar ham har safar aralashtiriladi
@@ -90,7 +92,7 @@ function TestMode() {
     const entry = { score: all.filter(isRight).length, total: items.length, date: new Date().toISOString() };
     const h = [entry, ...history].slice(0, 50);
     setHistory(h);
-    localStorage.setItem(HISTORY_KEY, JSON.stringify(h));
+    localStorage.setItem(historyKey, JSON.stringify(h));
     setState('results');
   };
 
@@ -236,23 +238,23 @@ function Rating({ history, best }) {
 
 /* ---------------------- 2-menyu: Barcha savollar ---------------------- */
 
-const INDEX = questions.map((q) => ({
-  ...q,
-  qhay: norm(q.q),
-  hay: norm([q.q, ...q.o.map((o) => o.t)].join(' ')),
-}));
-
-function AllQuestions() {
+function AllQuestions({ questions }) {
   const [query, setQuery] = useState('');
   const [onlyCorrect, setOnlyCorrect] = useState(false);
   const [onlyQuestions, setOnlyQuestions] = useState(false);
 
+  const index = useMemo(() => questions.map((q) => ({
+    ...q,
+    qhay: norm(q.q),
+    hay: norm([q.q, ...q.o.map((o) => o.t)].join(' ')),
+  })), [questions]);
+
   const list = useMemo(() => {
     const q = norm(query.trim());
-    if (!q) return INDEX;
+    if (!q) return index;
     // "Faqat savollar orasidan" belgilansa, javob variantlari qidiruvga kirmaydi
-    return INDEX.filter((x) => (onlyQuestions ? x.qhay : x.hay).includes(q) || String(x.id) === q);
-  }, [query, onlyQuestions]);
+    return index.filter((x) => (onlyQuestions ? x.qhay : x.hay).includes(q) || String(x.id) === q);
+  }, [index, query, onlyQuestions]);
 
   return (
     <div>
@@ -302,14 +304,59 @@ function AllQuestions() {
   );
 }
 
+/* ------------------------- 0-menyu: Fan tanlash ------------------------ */
+
+const loadSubject = () => {
+  const saved = localStorage.getItem(SUBJECT_KEY);
+  return SUBJECTS.includes(saved) ? saved : null;
+};
+
+function SubjectPicker({ onPick }) {
+  return (
+    <motion.div className="card center" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+      <GraduationCap size={48} className="accent" />
+      <h2>Fanni tanlang</h2>
+      <p className="muted">TDAU · "Agroiqtisodiyot" kafedrasi</p>
+      <div className="subject-list">
+        {SUBJECTS.map((s) => (
+          <button key={s} className="subject-item" onClick={() => onPick(s)}>
+            <span>{s}</span>
+            <span className="muted small">{questionsBySubject[s].length} ta savol</span>
+            <ArrowRight size={18} />
+          </button>
+        ))}
+      </div>
+    </motion.div>
+  );
+}
+
 /* -------------------------------- App -------------------------------- */
 
 export default function App() {
+  const [subject, setSubject] = useState(() => loadSubject() ?? (SUBJECTS.length === 1 ? SUBJECTS[0] : null));
   const [tab, setTab] = useState('test');
+
+  const pickSubject = (s) => {
+    localStorage.setItem(SUBJECT_KEY, s);
+    setSubject(s);
+    setTab('test');
+  };
+
+  if (!subject) {
+    return <div className="app"><SubjectPicker onPick={pickSubject} /></div>;
+  }
+
+  const questions = questionsBySubject[subject];
+
   return (
     <div className="app">
       <header className="header">
-        <h1>{SUBJECT}</h1>
+        {SUBJECTS.length > 1 && (
+          <button className="btn back" onClick={() => setSubject(null)}>
+            <ChevronLeft size={18} /> Fanni almashtirish
+          </button>
+        )}
+        <h1>{subject}</h1>
         <p>TDAU · "Agroiqtisodiyot" kafedrasi · {questions.length} ta test savoli</p>
       </header>
 
@@ -322,9 +369,10 @@ export default function App() {
         </button>
       </nav>
 
-      {/* Menyu almashganda test holati yo'qolmasligi uchun ikkalasi ham saqlanadi, faqat yashiriladi */}
-      <div hidden={tab !== 'test'}><TestMode /></div>
-      <div hidden={tab !== 'all'}><AllQuestions /></div>
+      {/* Menyu almashganda test holati yo'qolmasligi uchun ikkalasi ham saqlanadi, faqat yashiriladi.
+          key={subject} - fan almashtirilganda holat (test, qidiruv) tozalanib qayta boshlansin. */}
+      <div hidden={tab !== 'test'}><TestMode key={subject} questions={questions} subject={subject} /></div>
+      <div hidden={tab !== 'all'}><AllQuestions key={subject} questions={questions} /></div>
     </div>
   );
 }

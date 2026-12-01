@@ -100,6 +100,22 @@ button { font: inherit; }
 .btn.primary { background: var(--primary); color: #fff; }
 .btn.primary:hover { background: var(--primary-hover); }
 .btn.big { font-size: 1.1rem; padding: .9rem 2rem; border-radius: 1rem; margin-top: .5rem; }
+.btn.back {
+  background: transparent; color: var(--muted); padding: .4rem .7rem;
+  margin: 0 auto .6rem; font-weight: 600;
+}
+.btn.back:hover { color: var(--primary); }
+
+/* Fan tanlash */
+.subject-list { display: flex; flex-direction: column; gap: .7rem; width: 100%; }
+.subject-item {
+  display: flex; align-items: center; justify-content: space-between; gap: .7rem;
+  width: 100%; text-align: left; border: 2px solid var(--border); border-radius: .9rem;
+  background: var(--card); padding: 1rem 1.2rem; font-weight: 600; cursor: pointer;
+  transition: border-color .15s, background .15s;
+}
+.subject-item:hover { border-color: var(--primary); background: rgba(79, 70, 229, .05); }
+.subject-item > span:first-child { flex: 1; }
 
 /* Test */
 .topline { display: flex; justify-content: space-between; color: var(--muted); font-weight: 600; margin-bottom: .6rem; }

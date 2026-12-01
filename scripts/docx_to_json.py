@@ -9,7 +9,11 @@ Format (docx ichida):
     ...
     ++++
 
-Ishlatish:  python3 scripts/docx_to_json.py savollar.docx
+src/questions.json fan nomi bo'yicha kalitlangan: { "<Fan nomi>": [savollar...] }.
+Yangi fan qo'shilganda mavjud fanlar saqlanib qoladi, faqat ko'rsatilgan fan kaliti
+yoziladi/yangilanadi.
+
+Ishlatish:  python3 scripts/docx_to_json.py savollar.docx "Fan nomi"
 """
 import html
 import json
@@ -22,7 +26,7 @@ from pathlib import Path
 def docx_lines(path):
     xml = zipfile.ZipFile(path).read("word/document.xml").decode("utf8")
     for p in re.findall(r"<w:p[ >].*?</w:p>", xml, flags=re.S):
-        yield html.unescape("".join(re.findall(r"<w:t[^>]*>(.*?)</w:t>", p, flags=re.S)))
+        yield html.unescape("".join(re.findall(r"<w:t(?:\s[^>]*)?>(.*?)</w:t>", p, flags=re.S)))
 
 
 def parse(path):
@@ -47,7 +51,14 @@ def parse(path):
 
 
 if __name__ == "__main__":
-    qs = parse(sys.argv[1])
+    if len(sys.argv) < 3:
+        raise SystemExit("Ishlatish: python3 scripts/docx_to_json.py savollar.docx \"Fan nomi\"")
+
+    docx_path, subject = sys.argv[1], sys.argv[2]
+    qs = parse(docx_path)
+
     out = Path(__file__).resolve().parent.parent / "src" / "questions.json"
-    out.write_text(json.dumps(qs, ensure_ascii=False, indent=1), encoding="utf8")
-    print(f"{len(qs)} ta savol -> {out}")
+    bySubject = json.loads(out.read_text(encoding="utf8")) if out.exists() else {}
+    bySubject[subject] = qs
+    out.write_text(json.dumps(bySubject, ensure_ascii=False, indent=1), encoding="utf8")
+    print(f"{len(qs)} ta savol -> {out} [\"{subject}\"]")
